@@ -1,0 +1,3979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Ansonix Utility & Knowledge Hub (ansonix.online) — EMI, SIP, Income Tax, Exact Age, Image Compressor & 3.5x4.5cm Passport Photo Maker, Sarkari Yojana updates, Tech & AI directory, Health & Home Remedies, and Quick & Regional Recipes."
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <title>Ansonix Utility &amp; Knowledge Hub | Calculators, Sarkari Yojana, Tech, Health &amp; Recipes</title>
+
+  <script id="ansonix-jsonld-schema" type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Ansonix Utility & Knowledge Hub",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "url": "https://ansonix.online/"
+    }
+  </script>
+
+  <style>
+    /* ========================================================================
+       EMBEDDED CSS3 DESIGN SYSTEM & RESPONSIVE LAYOUT
+       ======================================================================== */
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-dark: #0f172a;
+      --bg-dark-card: #1e293b;
+      --text-main: #0f172a;
+      --text-body: #334155;
+      --text-muted: #64748b;
+      --border-light: #e2e8f0;
+      --border-dark: #334155;
+      --primary: #4f46e5;
+      --primary-hover: #4338ca;
+      --primary-soft: #eef2ff;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --rose: #e11d48;
+      --rose-soft: #fff1f2;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 24px;
+      --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 10px 25px rgba(15, 23, 42, 0.1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.55;
+      overflow-x: hidden;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    button, input, select {
+      font-family: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    /* Header & Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .header-top {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: transparent;
+      border: none;
+      padding: 0;
+      text-align: left;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 17px;
+      color: var(--text-main);
+      display: block;
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 240px;
+      max-width: 420px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+      display: flex;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 9px 12px 9px 36px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-light);
+      background: var(--bg-subtle);
+      font-size: 14px;
+      color: var(--text-main);
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .search-input:focus {
+      outline: none;
+      background: var(--bg-card);
+      border-color: var(--primary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-strip {
+      border-top: 1px solid #f1f5f9;
+      background: var(--bg-card);
+    }
+
+    .nav-strip-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: thin;
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 13px;
+      border-radius: var(--radius-md);
+      border: none;
+      background: transparent;
+      color: var(--text-body);
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .nav-pill:hover {
+      background: var(--bg-subtle);
+      color: var(--text-main);
+    }
+
+    .nav-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .nav-pill.legal-pill.active {
+      background: var(--bg-dark);
+      color: #ffffff;
+    }
+
+    .nav-divider {
+      width: 1px;
+      height: 20px;
+      background: var(--border-light);
+      margin: 0 4px;
+      flex-shrink: 0;
+    }
+
+    /* Buttons & Badges */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid transparent;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+    }
+
+    .btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+    }
+
+    .btn-emerald {
+      background: var(--emerald);
+      color: #ffffff;
+    }
+
+    .btn-emerald:hover:not(:disabled) {
+      background: #047857;
+    }
+
+    .btn-danger {
+      background: var(--rose);
+      color: #ffffff;
+    }
+
+    .btn-danger:hover:not(:disabled) {
+      background: #be123c;
+    }
+
+    .btn-outline {
+      background: var(--bg-card);
+      color: var(--text-body);
+      border-color: var(--border-light);
+    }
+
+    .btn-outline:hover:not(:disabled) {
+      background: var(--bg-subtle);
+    }
+
+    .btn-dark-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-dark-ghost:hover:not(:disabled) {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .badge-indigo {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .badge-emerald {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+    }
+
+    .badge-amber {
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+
+    /* Main Container */
+    .main-container {
+      flex: 1 0 auto;
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .card-lg {
+      padding: 24px;
+      border-radius: var(--radius-xl);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .grid-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 768px) {
+      .grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .grid-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .split-12 {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
+    }
+
+    @media (min-width: 1024px) {
+      .split-12 {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+      }
+      .col-5 {
+        grid-column: span 5 / span 5;
+      }
+      .col-7 {
+        grid-column: span 7 / span 7;
+      }
+      .col-4 {
+        grid-column: span 4 / span 4;
+      }
+      .col-8 {
+        grid-column: span 8 / span 8;
+      }
+    }
+
+    /* Long Home Page */
+    .home-sticky-nav {
+      position: sticky;
+      top: 104px;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 8px 12px;
+      margin-bottom: 24px;
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .anchor-btn {
+      padding: 6px 12px;
+      border-radius: 10px;
+      border: none;
+      background: transparent;
+      color: var(--text-body);
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .anchor-btn:hover {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .hero-banner {
+      background: var(--bg-dark);
+      color: #ffffff;
+      border-radius: var(--radius-xl);
+      padding: 28px 22px;
+      border: 1px solid var(--border-dark);
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 640px) {
+      .hero-banner {
+        padding: 40px;
+      }
+    }
+
+    .hero-banner h1 {
+      margin: 12px 0 10px;
+      font-size: clamp(26px, 4.2vw, 44px);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-banner p {
+      color: #cbd5e1;
+      max-width: 780px;
+      margin: 0;
+      font-size: 15px;
+    }
+
+    .stat-tile {
+      background: var(--bg-dark-card);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+
+    .stat-tile-label {
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    .stat-tile-val {
+      font-size: 18px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-top: 2px;
+    }
+
+    .section-block {
+      margin-top: 32px;
+      scroll-margin-top: 152px;
+    }
+
+    .section-head {
+      margin-bottom: 16px;
+    }
+
+    .section-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+    }
+
+    .section-title {
+      margin: 4px 0 0;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    /* Form Controls */
+    .field-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-body);
+      margin-bottom: 6px;
+    }
+
+    .input-control, .select-control {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: var(--radius-md);
+      border: 1px solid #cbd5e1;
+      background: var(--bg-card);
+      font-size: 14px;
+      color: var(--text-main);
+    }
+
+    .input-control:focus, .select-control:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .range-control {
+      width: 100%;
+      accent-color: var(--primary);
+    }
+
+    .result-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+    }
+
+    .result-big {
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    /* Filter Chips */
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip-btn {
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-light);
+      background: var(--bg-subtle);
+      color: var(--text-body);
+      font-size: 12px;
+      font-weight: 600;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .chip-btn:hover {
+      background: #e2e8f0;
+    }
+
+    .chip-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .chip-btn.active-emerald {
+      background: var(--emerald);
+      border-color: var(--emerald);
+      color: #ffffff;
+    }
+
+    /* Tables */
+    .table-wrap {
+      max-height: 280px;
+      overflow: auto;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+
+    th {
+      position: sticky;
+      top: 0;
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border-light);
+      font-weight: 700;
+    }
+
+    td {
+      padding: 9px 12px;
+      border-bottom: 1px solid #f1f5f9;
+      color: var(--text-body);
+    }
+
+    /* Accordion FAQ */
+    .faq-item {
+      border-bottom: 1px solid var(--border-light);
+      padding: 12px 0;
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 4px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .faq-answer {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--text-body);
+      line-height: 1.6;
+    }
+
+    /* Alerts & Toast */
+    .alert {
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .alert-warn {
+      background: var(--amber-soft);
+      border: 1px solid #fde68a;
+      color: #92400e;
+    }
+
+    .alert-error {
+      background: var(--rose-soft);
+      border: 1px solid #fecdd3;
+      color: #9f1239;
+    }
+
+    .alert-success {
+      background: var(--emerald-soft);
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+    }
+
+    .alert-info {
+      background: var(--primary-soft);
+      border: 1px solid #c7d2fe;
+      color: #3730a3;
+    }
+
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 60;
+      background: var(--bg-dark);
+      color: #ffffff;
+      padding: 11px 16px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(15, 23, 42, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-xl);
+      max-width: 720px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    pre.code-block {
+      background: var(--bg-dark);
+      color: #f1f5f9;
+      padding: 14px;
+      border-radius: var(--radius-md);
+      font-size: 12px;
+      overflow-x: auto;
+      line-height: 1.55;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-card);
+      border-top: 1px solid var(--border-light);
+      margin-top: auto;
+    }
+
+    .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 32px 16px;
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 24px;
+      font-size: 13px;
+      color: var(--text-body);
+    }
+
+    @media (min-width: 640px) {
+      .footer-inner {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .footer-inner {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .footer-col-title {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--text-main);
+      margin-bottom: 10px;
+    }
+
+    .footer-link-btn {
+      display: block;
+      background: transparent;
+      border: none;
+      padding: 3px 0;
+      text-align: left;
+      font-size: 13px;
+      color: var(--text-body);
+    }
+
+    .footer-link-btn:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .line-through {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- ========================================================================
+       MODULAR ES MODULE APPLICATION (FIREBASE v10+ & ALL 5 MODULES)
+       ======================================================================== -->
+  <script type="module">
+    import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
+    import { getAnalytics, isSupported, logEvent } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-analytics.js';
+    import {
+      getFirestore,
+      collection,
+      doc,
+      setDoc,
+      deleteDoc,
+      onSnapshot,
+      writeBatch,
+      serverTimestamp,
+    } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
+    import {
+      getAuth,
+      onAuthStateChanged,
+      signInWithEmailAndPassword,
+      createUserWithEmailAndPassword,
+      signOut,
+      GoogleAuthProvider,
+      signInWithPopup,
+    } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
+
+    // ------------------------------------------------------------------------
+    // 1. FIREBASE CONFIGURATION & INITIALIZATION (EXACT CONFIG, NO PHONE OTP)
+    // ------------------------------------------------------------------------
+    const firebaseConfig = {
+      apiKey: 'AIzaSyCoz4cE5_U3xSHE0yp3c544TPFln8h951M',
+      authDomain: 'ansonix-e1c5b.firebaseapp.com',
+      projectId: 'ansonix-e1c5b',
+      storageBucket: 'ansonix-e1c5b.firebasestorage.app',
+      messagingSenderId: '346517029444',
+      appId: '1:346517029444:web:65acf38a434b5e5bf6b211',
+      measurementId: 'G-5NVQRV54D3',
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+    const auth = getAuth(app);
+    const googleProvider = new GoogleAuthProvider();
+
+    let analyticsInstance = null;
+    if (typeof window !== 'undefined') {
+      isSupported()
+        .then((supported) => {
+          if (supported) {
+            analyticsInstance = getAnalytics(app);
+          }
+        })
+        .catch(() => {});
+    }
+
+    function trackEvent(eventName, params = {}) {
+      if (analyticsInstance) {
+        try {
+          logEvent(analyticsInstance, eventName, params);
+        } catch {
+          // Ignore analytics errors
+        }
+      }
+    }
+
+    // ------------------------------------------------------------------------
+    // 2. LONG-FORM LEGAL DOCUMENTS (PRIVACY, TERMS, SERVICE LOGIN POLICY)
+    // ------------------------------------------------------------------------
+    const LEGAL_DOCS = {
+      privacy: {
+        id: 'privacy',
+        badge: 'Privacy Policy • ansonix.online',
+        title: 'Comprehensive Privacy Policy for Ansonix Utility & Knowledge Hub',
+        effectiveDate: 'Effective Date: December 8, 2026 • Domain: ansonix.online / ansonix-e1c5b.firebaseapp.com',
+        intro:
+          'This Privacy Policy explains how Ansonix ("we", "our", or "us") collects, processes, safeguards, and retains information when you visit ansonix.online or ansonix-e1c5b.firebaseapp.com, authenticate through our service login gate, and use our financial, utility, government scheme, technical, health, and recipe modules.',
+        sections: [
+          {
+            anchor: 'priv-1',
+            heading: '1. Scope & Authenticated Service Model',
+            paragraphs: [
+              'Ansonix combines client-side utilities, real-time Firestore-backed catalogs, and account-linked bookmarks. Signing in with Email/Password or Google Sign-In enables personalized bookmarking and policy acknowledgment tracking under Firebase Authentication.',
+              'Phone OTP verification is not used anywhere on Ansonix. Authentication is handled strictly via Firebase Email/Password or Google OAuth.',
+            ],
+          },
+          {
+            anchor: 'priv-2',
+            heading: '2. Information We Process',
+            paragraphs: [
+              'Account & Identity Records: When authenticating via Email/Password or Google Sign-In, Firebase Authentication processes account identifiers such as email address, display name, UID, and sign-in timestamps.',
+              'Saved Bookmarks & Policy Consent: Bookmarked tools, schemes, guides, remedies, and recipes, along with policy acceptance records, may be stored in Cloud Firestore under your user profile and locally in browser storage.',
+              'Local Calculator & HTML5 Canvas Inputs: Loan principal, interest rate, SIP amount, tax deductions, birth dates, BMI/calorie measurements, and uploaded photos in the Image Compressor and 3.5x4.5cm Passport Photo Maker are processed locally in your browser via JavaScript and HTML5 Canvas.',
+              'Analytics Events: Where supported, Firebase Analytics collects aggregated interaction events such as module views, bookmark actions, and authentication events.',
+            ],
+          },
+          {
+            anchor: 'priv-3',
+            heading: '3. Security, Retention & User Controls',
+            paragraphs: [
+              'Traffic between your browser and Firebase services uses HTTPS/TLS encryption, and Firestore rules restrict user subcollections to the authenticated user UID.',
+              'You can sign out at any time, remove bookmarks, or clear browser storage. Refreshing or closing the page clears local canvas image previews.',
+            ],
+          },
+        ],
+      },
+      terms: {
+        id: 'terms',
+        badge: 'Terms & Conditions • Legal Agreement',
+        title: 'Terms & Conditions of Use for Ansonix Portal',
+        effectiveDate: 'Effective Date: December 8, 2026 • Governing Jurisdiction: India',
+        intro:
+          'These Terms & Conditions ("Terms") govern your use of ansonix.online, ansonix-e1c5b.firebaseapp.com, and all tools, calculators, scheme guides, tech tutorials, wellness plans, and recipes provided on the portal.',
+        sections: [
+          {
+            anchor: 'term-1',
+            heading: '1. Acceptance & Informational Nature of Content',
+            paragraphs: [
+              'By accepting the policies, signing in, or using Ansonix, you agree to these Terms. Calculators, scheme summaries, recruitment guides, wellness/remedy notes, and recipes are provided for informational and utility assistance.',
+              'Always verify official scheme eligibility, exam dates/notifications, tax filings, financial decisions, and medical/dietary changes with qualified professionals or official portals.',
+            ],
+          },
+          {
+            anchor: 'term-2',
+            heading: '2. Acceptable Use & Prohibited Actions',
+            paragraphs: [
+              'You agree not to scrape or overload the portal, attempt to bypass authentication gates or Firestore security rules, submit malicious inputs, or use automated scripts that disrupt service availability.',
+            ],
+          },
+          {
+            anchor: 'term-3',
+            heading: '3. Warranties Disclaimer & Limitation of Liability',
+            paragraphs: [
+              'All tools and content are provided on an "AS IS" and "AS AVAILABLE" basis without warranties of uninterrupted operation or error-free results. To the fullest extent permitted by law, Ansonix is not liable for indirect or consequential damages arising from portal use.',
+            ],
+          },
+        ],
+      },
+      'service-login': {
+        id: 'service-login',
+        badge: 'Service & Login Policy • Bina Login Seva Nahi',
+        title: 'Service Usage & Mandatory Login Policy ("Bina Login Seva Nahi")',
+        effectiveDate: 'Effective Date: December 8, 2026 • Policy ID: ASX-LOGIN-V2',
+        intro:
+          'Ansonix enforces sign-in access ("Bina Login Seva Nahi") before opening the five interactive modules so sessions are accountable, Firestore collections and bookmarks are protected, and service stability is maintained.',
+        sections: [
+          {
+            anchor: 'log-1',
+            heading: '1. Email/Password & Google Sign-In Requirement',
+            paragraphs: [
+              'Visitors may inspect the Long Home Page and read the Privacy Policy, Terms & Conditions, and Service & Login Policy prior to authentication. Opening the interactive modules requires signing in via Email/Password or Google Sign-In.',
+            ],
+          },
+          {
+            anchor: 'log-2',
+            heading: '2. Account Responsibility & Fair Usage',
+            paragraphs: [
+              'Keep your credentials safe and sign out on shared devices. Accounts engaging in abusive requests or unauthorized access attempts may be restricted.',
+            ],
+          },
+        ],
+      },
+    };
+
+    // ------------------------------------------------------------------------
+    // 3. AUTHENTIC SEED DATA (ZERO PLACEHOLDER TEXT)
+    // ------------------------------------------------------------------------
+    const INITIAL_SARKARI_UPDATES = [
+      {
+        id: 'pm-kisan-samman-nidhi',
+        title: 'PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)',
+        category: 'Government Schemes',
+        status: 'Active Scheme',
+        updatedLabel: '₹6,000 / Year in 3 Installments',
+        summary:
+          'Direct income support of ₹6,000 annually in three equal installments of ₹2,000 every four months transferred to bank accounts of eligible landholding farmer families.',
+        eligibility:
+          'Landholding farmer families meeting scheme guidelines, subject to statutory exclusion criteria.',
+        keyDates: 'Apr–Jul, Aug–Nov, Dec–Mar cycles (e-KYC & Aadhaar bank seeding required)',
+        documents: ['Land record details', 'Aadhaar-seeded bank account', 'Active mobile number'],
+        officialUrl: 'https://pmkisan.gov.in/',
+        faqQ: 'Is e-KYC required for PM-KISAN payments?',
+        faqA: 'Yes, Aadhaar-based e-KYC and Aadhaar bank account seeding are required to receive installments smoothly.',
+      },
+      {
+        id: 'pmay-housing-mission',
+        title: 'Pradhan Mantri Awas Yojana (PMAY-G & PMAY-U 2.0)',
+        category: 'Government Schemes',
+        status: 'Active Mission',
+        updatedLabel: 'Rural & Urban Housing Support',
+        summary:
+          'Financial assistance for building pucca homes with basic household amenities for eligible rural and urban families without a pucca house.',
+        eligibility:
+          'Houseless households or families living in kutcha/dilapidated houses as per rural/urban scheme criteria.',
+        keyDates: 'Phase-wise beneficiary verification and state portal registration',
+        documents: ['Identity & address proof', 'Income / eligibility proof', 'Bank account details'],
+        officialUrl: 'https://pmaymis.gov.in/',
+        faqQ: 'How can applicants track PMAY application status?',
+        faqA: 'Applicants can check status using their registration/assessment details on the official PMAY portal or state nodal dashboard.',
+      },
+      {
+        id: 'ayushman-bharat-pmjay',
+        title: 'Ayushman Bharat PM-JAY Health Coverage',
+        category: 'Government Schemes',
+        status: 'Active Coverage',
+        updatedLabel: 'Up to ₹5 Lakh / Family / Year',
+        summary:
+          'Cashless secondary and tertiary hospitalization coverage up to ₹5 lakh per family per year at empanelled hospitals.',
+        eligibility:
+          'Eligible SECC/NFSA/state-covered families and senior citizens under expanded senior citizen provisions.',
+        keyDates: 'Continuous card verification and hospital admission support',
+        documents: ['Aadhaar card', 'Ration card / family ID'],
+        officialUrl: 'https://pmjay.gov.in/',
+        faqQ: 'Where can I get cashless treatment under PM-JAY?',
+        faqA: 'Cashless treatment is available at government hospitals and empanelled private hospitals listed on the official PM-JAY directory.',
+      },
+      {
+        id: 'upsc-civil-services-cse',
+        title: 'UPSC Civil Services Examination (CSE)',
+        category: 'Latest Jobs',
+        status: 'Annual Recruitment',
+        updatedLabel: 'IAS, IPS, IFS & Central Services',
+        summary:
+          'National competitive examination conducted by the Union Public Service Commission for Group A and Group B civil services.',
+        eligibility:
+          'Bachelor’s degree from a recognized university; minimum age 21 years (category/service rules apply).',
+        keyDates: 'Annual notification, Preliminary exam, Main written exam & Personality Test',
+        documents: ['Degree certificate', 'Valid photo ID', 'Category/EWS/PwBD certificates if applicable'],
+        officialUrl: 'https://upsc.gov.in/',
+        faqQ: 'What are the stages of UPSC CSE?',
+        faqA: 'UPSC CSE comprises Preliminary Examination, Main Examination, and Personality Test (Interview).',
+      },
+      {
+        id: 'ssc-cgl-recruitment',
+        title: 'SSC Combined Graduate Level (CGL)',
+        category: 'Latest Jobs',
+        status: 'Annual Recruitment',
+        updatedLabel: 'Central Ministries & Departments',
+        summary:
+          'Graduate-level recruitment by the Staff Selection Commission for tax, audit, inspector, administrative, and statistical posts.',
+        eligibility:
+          'Bachelor’s degree in a relevant discipline; age limits vary by post pay level.',
+        keyDates: 'Annual SSC calendar; Tier-I and Tier-II computer-based exams',
+        documents: ['Graduation degree/mark sheets', 'Photo ID', 'Photograph & signature per SSC rules'],
+        officialUrl: 'https://ssc.gov.in/',
+        faqQ: 'Is there an interview in SSC CGL?',
+        faqA: 'No, selection is based on computer-based examination tiers plus applicable skill/typing/document verification.',
+      },
+      {
+        id: 'rrb-admit-card-guide',
+        title: 'RRB CBT City Intimation Slip & e-Call Letter',
+        category: 'Admit Cards',
+        status: 'Admit Card Guide',
+        updatedLabel: 'Railway Recruitment Boards',
+        summary:
+          'How candidates check exam city slips and download e-call letters before Railway Recruitment Board computer-based tests.',
+        eligibility:
+          'Candidates whose applications are provisionally accepted for the respective RRB notification.',
+        keyDates: 'City slip ahead of exam; e-Call Letter a few days prior to exam date',
+        documents: ['Registration number & Date of Birth', 'Printed e-Call Letter', 'Original photo ID'],
+        officialUrl: 'https://indianrailways.gov.in/',
+        faqQ: 'What should I carry to the RRB CBT exam center?',
+        faqA: 'Carry the printed e-Call Letter, an original valid photo ID matching application details, and required photographs as instructed.',
+      },
+      {
+        id: 'nta-scorecard-result-guide',
+        title: 'NTA Scorecard & Result Verification',
+        category: 'Exam Results',
+        status: 'Result Guide',
+        updatedLabel: 'National Testing Agency',
+        summary:
+          'Steps to verify percentile scores, All-India Ranks, and qualifying status on official NTA portals.',
+        eligibility:
+          'Candidates who appeared in the respective NTA examination.',
+        keyDates: 'Published on official NTA portals following answer-key processing',
+        documents: ['Application number', 'Date of birth / password', 'Security pin'],
+        officialUrl: 'https://nta.ac.in/',
+        faqQ: 'Why save the PDF scorecard right away?',
+        faqA: 'Saving the PDF scorecard provides a reliable copy for counseling, admission forms, and document verification.',
+      },
+    ];
+
+    const INITIAL_TECH_GUIDES = [
+      {
+        id: 'pan-aadhaar-link-status',
+        title: 'Check PAN–Aadhaar Link Status & Link on e-Filing Portal',
+        category: 'Identity & Tax',
+        readTime: '4 min',
+        summary:
+          'Verify whether your PAN and Aadhaar are linked and follow the official e-Filing workflow when linking is pending.',
+        steps: [
+          {
+            title: 'Open Official e-Filing Link Status Page',
+            detail: 'Go to incometax.gov.in and open "Link Aadhaar Status" or "Link Aadhaar" under Quick Links.',
+            copyText: 'https://eportal.incometax.gov.in/iec/foservices/#/pre-login/link-aadhaar-status',
+          },
+          {
+            title: 'Enter PAN & Aadhaar Details',
+            detail: 'Submit your PAN and Aadhaar numbers and complete verification on the portal.',
+            copyText: 'Keep PAN and Aadhaar details ready before checking status',
+          },
+          {
+            title: 'Pay Applicable Fee if Required',
+            detail: 'If unlinked and fee applies, complete payment under Minor Head 500 on e-Pay Tax, wait for reflection, and submit linking.',
+            copyText: 'e-Pay Tax -> Income Tax -> Minor Head 500',
+          },
+        ],
+      },
+      {
+        id: 'whatsapp-encrypted-backup',
+        title: 'Enable End-to-End Encrypted WhatsApp Backup',
+        category: 'Messaging & Cloud',
+        readTime: '3 min',
+        summary:
+          'Back up chats to Google Drive or iCloud and enable end-to-end encrypted backup for extra privacy.',
+        steps: [
+          {
+            title: 'Open Chat Backup Settings',
+            detail: 'Go to WhatsApp Settings > Chats > Chat backup (Android) or Settings > General > Chat Backup (iPhone).',
+            copyText: 'Settings -> Chats -> Chat backup',
+          },
+          {
+            title: 'Select Schedule & Cloud Account',
+            detail: 'Choose Daily, Weekly, or Monthly backups and link your Google Account or iCloud.',
+            copyText: 'Recommended: Daily backup over Wi-Fi',
+          },
+          {
+            title: 'Turn On End-to-End Encrypted Backup',
+            detail: 'Select "End-to-end encrypted backup" and save a strong password or 64-digit key.',
+            copyText: 'Settings -> Chats -> Chat backup -> End-to-end encrypted backup',
+          },
+        ],
+      },
+      {
+        id: 'authenticator-2fa-passkeys',
+        title: 'Secure Accounts with Authenticator 2FA & Passkeys',
+        category: 'Cybersecurity',
+        readTime: '5 min',
+        summary:
+          'Strengthen email, banking, and developer accounts using authenticator apps, passkeys, and offline backup codes.',
+        steps: [
+          {
+            title: 'Protect Your Vault & Device',
+            detail: 'Enable biometric or strong PIN lock on your device and password/authenticator vault.',
+            copyText: 'Enable Biometric / Device PIN lock on your security vault',
+          },
+          {
+            title: 'Enroll Passkeys & Authenticator 2FA',
+            detail: 'Open Security settings on important accounts and register a passkey or TOTP authenticator code.',
+            copyText: 'Account -> Security -> Passkeys / 2-Step Verification',
+          },
+          {
+            title: 'Save Offline Backup Codes',
+            detail: 'Download single-use recovery codes and store them safely offline.',
+            copyText: 'Store 2FA backup codes offline',
+          },
+        ],
+      },
+    ];
+
+    const INITIAL_AI_TOOLS = [
+      {
+        id: 'google-gemini',
+        name: 'Google Gemini',
+        category: 'Writing & Research',
+        pricing: 'Free Tier Available',
+        useCase: 'Drafting structured outlines, summarizing articles, brainstorming, and multimodal Q&A.',
+        url: 'https://gemini.google.com/',
+      },
+      {
+        id: 'perplexity',
+        name: 'Perplexity',
+        category: 'Writing & Research',
+        pricing: 'Free Search Tier',
+        useCase: 'Research queries with cited web sources and concise topic summaries.',
+        url: 'https://www.perplexity.ai/',
+      },
+      {
+        id: 'github-copilot-free',
+        name: 'GitHub Copilot Free',
+        category: 'Coding & Dev',
+        pricing: 'Free Monthly Quota',
+        useCase: 'Code completion, unit test drafts, regex explanation, and editor assistance.',
+        url: 'https://github.com/features/copilot',
+      },
+      {
+        id: 'huggingface-spaces',
+        name: 'Hugging Face Spaces',
+        category: 'Coding & Dev',
+        pricing: 'Free Community Compute',
+        useCase: 'Running open-weight model demos, audio/vision tools, and ML experiments.',
+        url: 'https://huggingface.co/spaces',
+      },
+      {
+        id: 'canva',
+        name: 'Canva',
+        category: 'Image & Design',
+        pricing: 'Free Plan Available',
+        useCase: 'Creating social banners, presentations, posters, and quick visual templates.',
+        url: 'https://www.canva.com/',
+      },
+      {
+        id: 'notion',
+        name: 'Notion',
+        category: 'Productivity',
+        pricing: 'Free for Individuals',
+        useCase: 'Organizing study notes, task boards, checklists, and personal wikis.',
+        url: 'https://www.notion.so/',
+      },
+    ];
+
+    const INITIAL_YOGA_PLANS = [
+      {
+        id: 'yoga-weight-loss',
+        goal: 'Weight Loss',
+        title: 'Active Metabolic Flow & Portion Awareness',
+        duration: '30–40 mins / day',
+        poses: [
+          'Surya Namaskar (Sun Salutation) — 6 to 12 steady rounds',
+          'Utkatasana (Chair Pose) — 3 sets of 20–30 seconds',
+          'Bhujangasana & Ardha Shalabhasana — core & back engagement',
+          'Kapalbhati (gentle pace, empty stomach) — 3 rounds',
+        ],
+        dietGuidance:
+          'Focus on high-fiber vegetables, adequate protein (dal, legumes, paneer/tofu, curd, or lean options), hydration, and eating dinner 2–3 hours before sleep.',
+        precaution:
+          'Avoid vigorous breathwork or intense poses during pregnancy, uncontrolled high blood pressure, or acute injury.',
+      },
+      {
+        id: 'yoga-diabetes',
+        goal: 'Diabetes Management',
+        title: 'Glycemic Balance Asanas & Balanced Carbs',
+        duration: '30 mins / day',
+        poses: [
+          'Ardhamatsyendrasana (Half Spinal Twist) — calm abdominal twist',
+          'Mandukasana (Frog Pose) — gentle breathing',
+          'Paschimottanasana (Seated Forward Bend) — knees slightly bent if needed',
+          'Anulom Vilom Pranayama — 8–10 minutes for stress balance',
+        ],
+        dietGuidance:
+          'Pair whole grains or millets (jowar, bajra, whole wheat, brown rice) with fiber and protein, limit refined sugar, and take a 10–15 minute walk after meals.',
+        precaution:
+          'Check blood sugar around exercise if on glucose-lowering medication to avoid low blood sugar.',
+      },
+      {
+        id: 'yoga-stress-sleep',
+        goal: 'Stress & Sleep',
+        title: 'Restorative Evening Wind-Down',
+        duration: '20–25 mins before bed',
+        poses: [
+          'Viparita Karani (Legs-Up-the-Wall) — 5–10 minutes',
+          'Balasana (Child’s Pose) — slow deep breaths',
+          'Supta Baddha Konasana (Reclining Bound Angle)',
+          'Bhramari Pranayama (Humming Bee Breath) — 5–7 rounds',
+        ],
+        dietGuidance:
+          'Keep evening meals light and avoid caffeine from late afternoon onward.',
+        precaution:
+          'Keep inversions gentle if experiencing lower-back strain or eye discomfort.',
+      },
+    ];
+
+    const INITIAL_REMEDIES = [
+      {
+        id: 'haldi-doodh',
+        name: 'Haldi Doodh (Turmeric Golden Milk)',
+        focus: 'Evening Warmth & Throat Comfort',
+        ingredients: [
+          '1 cup (240 ml) milk or unsweetened plant milk',
+          '1/2 tsp turmeric powder (haldi)',
+          'Pinch of black pepper (kali mirch)',
+        ],
+        steps: [
+          'Warm milk gently over low-medium heat.',
+          'Whisk in turmeric and a pinch of black pepper.',
+          'Simmer for 2–3 minutes, strain, and sip warm.',
+        ],
+        safetyNote: 'Use culinary amounts; consult a physician if taking blood thinners or managing gallbladder issues.',
+      },
+      {
+        id: 'ginger-tulsi-kadha',
+        name: 'Ginger–Tulsi–Black Pepper Kadha',
+        focus: 'Seasonal Congestion & Warmth',
+        ingredients: [
+          '1.5 cups water',
+          '6–8 fresh tulsi leaves',
+          '1-inch crushed fresh ginger (adrak) & 2–3 crushed peppercorns',
+        ],
+        steps: [
+          'Boil 1.5 cups water in a pan.',
+          'Add ginger, tulsi leaves, and crushed black pepper.',
+          'Simmer until reduced to ~1 cup (6–8 mins), strain, and serve warm.',
+        ],
+        safetyNote: 'Keep spice strength mild if prone to acidity or reflux.',
+      },
+      {
+        id: 'jeera-ajwain-water',
+        name: 'Jeera–Ajwain Digestive Infusion',
+        focus: 'Post-Meal Bloating & Digestion',
+        ingredients: [
+          '2 cups water',
+          '1/2 tsp cumin seeds (jeera)',
+          '1/4 tsp carom seeds (ajwain)',
+        ],
+        steps: [
+          'Lightly toast jeera and ajwain for 20 seconds.',
+          'Add to water and simmer for 4–5 minutes.',
+          'Strain and sip warm.',
+        ],
+        safetyNote: 'Use in moderation if experiencing acute gastric acidity.',
+      },
+      {
+        id: 'soaked-methi-seeds',
+        name: 'Soaked Methi (Fenugreek) Seeds',
+        focus: 'Soluble Fiber & Morning Routine',
+        ingredients: [
+          '1 tsp fenugreek (methi) seeds',
+          '1/2 cup water',
+        ],
+        steps: [
+          'Soak 1 tsp methi seeds in water overnight.',
+          'Consume the soaked seeds and water in the morning.',
+        ],
+        safetyNote: 'Start with 1/2 tsp if new to fenugreek; consult a doctor during pregnancy or diabetes treatment.',
+      },
+    ];
+
+    const INITIAL_RECIPES = [
+      {
+        id: 'sabudana-khichdi',
+        title: 'Non-Sticky Sabudana Khichdi (Vrat Friendly)',
+        cookTimeCategory: '10–25 Mins',
+        prepMins: 10,
+        cookMins: 12,
+        tags: ['Vrat / Fasting', 'North Indian'],
+        summary: 'Fluffy non-sticky fasting khichdi with roasted peanuts, sendha namak, and fresh coriander.',
+        ingredients: [
+          '1 cup sabudana (tapioca pearls), soaked & drained dry',
+          '1/3 cup roasted peanuts, coarsely crushed',
+          '1 medium boiled potato, diced',
+          '1 tbsp ghee or peanut oil',
+          '1/2 tsp cumin seeds & 1–2 slit green chilies',
+          'Sendha namak (rock salt) & lemon juice',
+          'Fresh coriander leaves',
+        ],
+        steps: [
+          'Heat ghee in a pan; add cumin seeds and green chilies.',
+          'Add diced potatoes and lightly crisp for 2 minutes.',
+          'Add drained sabudana, sendha namak, and crushed peanuts; toss gently on low-medium heat for 4–5 minutes until translucent.',
+          'Finish with lemon juice and chopped coriander.',
+        ],
+      },
+      {
+        id: 'makhana-vrat-namkeen',
+        title: 'Crispy Makhana Vrat Namkeen',
+        cookTimeCategory: 'Under 10 Mins',
+        prepMins: 2,
+        cookMins: 7,
+        tags: ['Vrat / Fasting', 'Quick Snacks'],
+        summary: 'Crunchy roasted fox nuts tossed in ghee, sendha namak, and black pepper in under 10 minutes.',
+        ingredients: [
+          '2 cups phool makhana (fox nuts)',
+          '1 tbsp desi ghee',
+          '1/3 tsp sendha namak',
+          '1/4 tsp black pepper powder',
+        ],
+        steps: [
+          'Melt ghee in a wide pan on low flame.',
+          'Roast makhana for 6–7 minutes, stirring frequently, until crisp.',
+          'Toss with sendha namak and black pepper, cool briefly, and serve.',
+        ],
+      },
+      {
+        id: 'kanda-batata-poha',
+        title: 'Classic Kanda Poha (Flattened Rice)',
+        cookTimeCategory: '10–25 Mins',
+        prepMins: 5,
+        cookMins: 10,
+        tags: ['North Indian', 'Quick Snacks'],
+        summary: 'Light flattened rice tempered with mustard seeds, curry leaves, peanuts, onions, and turmeric.',
+        ingredients: [
+          '1.5 cups medium poha, rinsed & drained',
+          '1 small onion, finely chopped',
+          '2 tbsp peanuts',
+          '1 tbsp oil, 1/2 tsp mustard seeds, 8–10 curry leaves',
+          '1/4 tsp turmeric, salt to taste, squeeze of lime',
+        ],
+        steps: [
+          'Roast peanuts in oil and set aside.',
+          'Temper mustard seeds and curry leaves, then sauté chopped onion until soft.',
+          'Add turmeric and salt, fold in poha gently, cover for 2 minutes on low heat, and top with peanuts and lime.',
+        ],
+      },
+      {
+        id: 'tomato-pepper-rasam',
+        title: 'Tomato Pepper Rasam',
+        cookTimeCategory: '10–25 Mins',
+        prepMins: 7,
+        cookMins: 12,
+        tags: ['South Indian', 'Under 10 Mins'],
+        summary: 'Tangy, peppery South Indian rasam simmered with ripe tomatoes, crushed pepper-cumin, and curry leaves.',
+        ingredients: [
+          '2 ripe tomatoes, chopped',
+          '1 tbsp tamarind extract',
+          '1 tsp black pepper + 1 tsp cumin seeds, coarsely crushed',
+          '1.5 cups water, salt, pinch of turmeric & hing',
+          '1 tsp ghee, mustard seeds, curry leaves & coriander',
+        ],
+        steps: [
+          'Simmer tomatoes, tamarind extract, turmeric, hing, salt, and water for 6–7 minutes.',
+          'Add crushed pepper-cumin mix and simmer gently for 3 minutes until frothy.',
+          'Temper mustard seeds and curry leaves in ghee, pour over rasam, and garnish with coriander.',
+        ],
+      },
+      {
+        id: 'moong-dal-chilla',
+        title: 'High-Protein Moong Dal Chilla',
+        cookTimeCategory: '10–25 Mins',
+        prepMins: 10,
+        cookMins: 12,
+        tags: ['High Protein', 'North Indian'],
+        summary: 'Savory split yellow moong dal crepes seasoned with ginger, green chili, ajwain, and greens.',
+        ingredients: [
+          '1 cup split yellow moong dal, soaked 2–3 hours & drained',
+          '1-inch ginger & 1 green chili',
+          'Salt, pinch of turmeric & ajwain',
+          '2 tbsp chopped coriander/spinach',
+          'Oil or ghee for tawa',
+        ],
+        steps: [
+          'Blend soaked moong dal with ginger, green chili, salt, and water into a smooth batter.',
+          'Mix in turmeric, ajwain, and chopped greens.',
+          'Spread a ladle of batter thin on a hot tawa, drizzle oil/ghee, cook golden on both sides, and serve.',
+        ],
+      },
+    ];
+
+    const HOME_FAQS = [
+      {
+        q: 'Why does Ansonix ask to sign in before opening interactive modules?',
+        a: 'Our Service & Login Policy ("Bina Login Seva Nahi") protects service stability, prevents automated abuse on Firestore collections and utility workflows, and enables account-linked bookmarks.',
+      },
+      {
+        q: 'Which sign-in methods are supported?',
+        a: 'Ansonix supports Email & Password and Google Sign-In via Firebase Modular SDK (v10+). Phone OTP verification is not used.',
+      },
+      {
+        q: 'Are photos uploaded to the Image Compressor or Passport Photo Maker sent to a server?',
+        a: 'No. Compression and 3.5x4.5cm passport photo cropping run locally in your browser using HTML5 Canvas and object URLs.',
+      },
+      {
+        q: 'How can I share a direct link to a view?',
+        a: 'Every view updates the URL hash (#view=...) and provides a Share button in the header to copy the link.',
+      },
+    ];
+
+    const FIRESTORE_RULES_SNIPPET = `rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /sarkari_updates/{docId} {
+      allow read, write: if request.auth != null;
+    }
+    match /tech_guides/{docId} {
+      allow read, write: if request.auth != null;
+    }
+    match /ai_tools/{docId} {
+      allow read, write: if request.auth != null;
+    }
+    match /recipes/{docId} {
+      allow read, write: if request.auth != null;
+    }
+    match /users/{userId}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}`;
+
+    // ------------------------------------------------------------------------
+    // 4. FORMATTERS & SEO SCHEMA UPDATER
+    // ------------------------------------------------------------------------
+    function formatINR(num) {
+      if (!Number.isFinite(num)) return '₹0';
+      return new Intl.NumberFormat('en-IN', {
+        style: 'currency',
+        currency: 'INR',
+        maximumFractionDigits: 0,
+      }).format(Math.round(num));
+    }
+
+    function formatBytes(bytes) {
+      if (!bytes || bytes <= 0) return '0 B';
+      const k = 1024;
+      const units = ['B', 'KB', 'MB'];
+      const i = Math.floor(Math.log(bytes) / Math.log(k));
+      return `${parseFloat((bytes / Math.pow(k, i)).toFixed(1))} ${units[i]}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    const VIEW_SEO = {
+      home: {
+        title: 'Ansonix Utility & Knowledge Hub | Calculators, Sarkari Yojana, Tech, Health & Recipes',
+        description:
+          'Multi-section home page for Ansonix (ansonix.online) with EMI, SIP, Tax, Age, Image Compressor & Passport Photo tools, Sarkari Yojana, Tech & AI directory, Health hub, and Recipes.',
+        schemaName: 'Ansonix Utility & Knowledge Hub',
+      },
+      privacy: {
+        title: 'Privacy Policy | Ansonix Utility & Knowledge Hub',
+        description:
+          'Long-form Privacy Policy for Ansonix explaining Firebase authentication, data handling, client-side tools, and user privacy.',
+        schemaName: 'Ansonix Privacy Policy',
+      },
+      terms: {
+        title: 'Terms & Conditions | Ansonix Utility & Knowledge Hub',
+        description:
+          'Terms & Conditions of Use for Ansonix calculators, government scheme guides, tech tutorials, wellness plans, and recipes.',
+        schemaName: 'Ansonix Terms & Conditions',
+      },
+      'service-login': {
+        title: 'Service Usage & Login Policy ("Bina Login Seva Nahi") | Ansonix',
+        description:
+          'Service login policy for Ansonix covering Email/Password and Google Sign-In authentication.',
+        schemaName: 'Ansonix Service & Login Policy',
+      },
+      calculators: {
+        title: 'Micro-Tools & Calculators Suite | Ansonix Utility & Knowledge Hub',
+        description:
+          'EMI with amortization schedule, SIP return calculator, Income Tax estimator, Exact Age calculator, Image Compressor, and 3.5x4.5cm Passport Photo Maker.',
+        schemaName: 'Ansonix Micro-Tools & Calculators Suite',
+      },
+      sarkari: {
+        title: 'Sarkari Yojana & Job Updates Portal | Ansonix Utility & Knowledge Hub',
+        description:
+          'Filterable portal for Government Schemes, Latest Jobs, Admit Cards, and Exam Results synced with Firestore.',
+        schemaName: 'Sarkari Yojana & Recruitment FAQ',
+      },
+      tech: {
+        title: 'Tech Tutorials & Free AI Tools Directory | Ansonix Utility & Knowledge Hub',
+        description:
+          'Step-by-step guides with copyable commands and a filterable directory of free AI tools.',
+        schemaName: 'Tech How-To Guides & AI Tools Directory',
+      },
+      health: {
+        title: 'Health, BMI & Calorie Calculator, Yoga Plans & Remedies | Ansonix',
+        description:
+          'BMI, BMR & daily calorie calculator, goal-based yoga & diet plans, and searchable home remedies.',
+        schemaName: 'Health, Fitness & Home Remedies Hub',
+      },
+      recipes: {
+        title: 'Quick & Regional Recipes Hub | Ansonix Utility & Knowledge Hub',
+        description:
+          'Filter recipes by cooking time and dietary/regional tags including Vrat/Fasting with interactive ingredient checklists.',
+        schemaName: 'Quick & Regional Recipes Collection',
+      },
+    };
+
+    function applySeoForView(viewName, sarkariItems) {
+      const meta = VIEW_SEO[viewName] || VIEW_SEO.home;
+      document.title = meta.title;
+
+      let descTag = document.querySelector('meta[name="description"]');
+      if (!descTag) {
+        descTag = document.createElement('meta');
+        descTag.name = 'description';
+        document.head.appendChild(descTag);
+      }
+      descTag.content = meta.description;
+
+      const scriptEl = document.getElementById('ansonix-jsonld-schema');
+      if (scriptEl) {
+        const url = `${window.location.origin}${window.location.pathname}#view=${viewName}`;
+        const jsonLd =
+          viewName === 'sarkari' && Array.isArray(sarkariItems) && sarkariItems.length > 0
+            ? {
+                '@context': 'https://schema.org',
+                '@type': 'FAQPage',
+                mainEntity: sarkariItems.slice(0, 4).map((it) => ({
+                  '@type': 'Question',
+                  name: it.faqQ,
+                  acceptedAnswer: { '@type': 'Answer', text: it.faqA },
+                })),
+              }
+            : {
+                '@context': 'https://schema.org',
+                '@type': 'WebApplication',
+                name: meta.schemaName,
+                applicationCategory: 'UtilitiesApplication',
+                operatingSystem: 'Web',
+                url,
+                description: meta.description,
+              };
+        scriptEl.textContent = JSON.stringify(jsonLd);
+      }
+    }
+
+    // ------------------------------------------------------------------------
+    // 5. APPLICATION STATE & RENDER ENGINE
+    // ------------------------------------------------------------------------
+    const VALID_VIEWS = [
+      'home',
+      'calculators',
+      'sarkari',
+      'tech',
+      'health',
+      'recipes',
+      'privacy',
+      'terms',
+      'service-login',
+    ];
+    const GATED_MODULES = ['calculators', 'sarkari', 'tech', 'health', 'recipes'];
+
+    function getInitialView() {
+      const m = window.location.hash.match(/view=([a-z-]+)/);
+      return m && VALID_VIEWS.includes(m[1]) ? m[1] : 'home';
+    }
+
+    const state = {
+      activeView: getInitialView(),
+      showLoginScreen: false,
+      globalSearch: '',
+      user: null,
+      authReady: false,
+
+      acceptedPrivacy: localStorage.getItem('ansonix_acc_privacy') === 'true',
+      acceptedTerms: localStorage.getItem('ansonix_acc_terms') === 'true',
+      acceptedServiceLogin: localStorage.getItem('ansonix_acc_login_policy') === 'true',
+
+      authMethod: 'email', // 'email' | 'google'
+      emailMode: 'login', // 'login' | 'signup'
+      loginEmail: '',
+      loginPassword: '',
+      authBusy: false,
+      authError: '',
+      authNotice: '',
+
+      // Home state
+      quickLoan: 2000000,
+      quickRate: 8.5,
+      quickYears: 15,
+      quickHeightCm: 170,
+      quickWeightKg: 68,
+      openFaqIdx: 0,
+
+      // Calculators state
+      activeTool: 'emi',
+      emiPrincipal: 2500000,
+      emiRate: 8.75,
+      emiYears: 15,
+      emiScheduleMode: 'yearly',
+
+      sipMonthly: 10000,
+      sipReturn: 12,
+      sipYears: 10,
+
+      taxGross: 1250000,
+      taxDeductions: 75000,
+
+      ageDob: '1998-05-15',
+      ageTarget: new Date().toISOString().slice(0, 10),
+
+      compQuality: 0.75,
+      compMaxWidth: 1280,
+      compOriginalFile: null,
+      compOriginalUrl: '',
+      compCompressedUrl: '',
+      compCompressedSize: 0,
+      compError: '',
+
+      passSourceUrl: '',
+      passZoom: 1,
+      passOffsetX: 0,
+      passOffsetY: 0,
+      passBrightness: 105,
+      passSheetMode: 'single',
+      passOutputUrl: '',
+      passError: '',
+
+      // Sarkari state
+      sarkariUpdates: INITIAL_SARKARI_UPDATES,
+      sarkariCategory: 'All',
+      sarkariLocalSearch: '',
+
+      // Tech state
+      techGuides: INITIAL_TECH_GUIDES,
+      aiTools: INITIAL_AI_TOOLS,
+      aiCategory: 'All',
+      copiedKey: '',
+      completedSteps: {},
+
+      // Health state
+      yogaPlans: INITIAL_YOGA_PLANS,
+      remedies: INITIAL_REMEDIES,
+      healthUnit: 'metric',
+      healthGender: 'male',
+      healthAge: 28,
+      healthHeightCm: 172,
+      healthWeightKg: 72,
+      healthHeightFt: 5,
+      healthHeightIn: 8,
+      healthWeightLbs: 158,
+      healthActivity: 1.55,
+      yogaGoal: 'All',
+      remedySearch: '',
+
+      // Recipes state
+      recipes: INITIAL_RECIPES,
+      recipeTime: 'All',
+      recipeDiet: 'All',
+      checkedIngredients: {},
+
+      // Bookmarks & Firestore
+      savedIds: (() => {
+        try {
+          return JSON.parse(localStorage.getItem('ansonix_saved_ids') || '[]');
+        } catch {
+          return [];
+        }
+      })(),
+      seeding: false,
+      rulesModalOpen: false,
+      toastMsg: '',
+    };
+
+    let toastTimer = null;
+    function showToast(msg) {
+      state.toastMsg = msg;
+      render();
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        state.toastMsg = '';
+        render();
+      }, 2600);
+    }
+
+    function setView(viewName) {
+      state.activeView = viewName;
+      window.location.hash = `view=${viewName}`;
+      applySeoForView(viewName, state.sarkariUpdates);
+      trackEvent('view_navigation', { view_name: viewName });
+      render();
+    }
+
+    function openModule(moduleId) {
+      if (!state.user) {
+        state.activeView = moduleId;
+        state.showLoginScreen = true;
+        window.location.hash = `view=${moduleId}`;
+        showToast('Sign in with Email or Google to open modules.');
+        render();
+        return;
+      }
+      state.showLoginScreen = false;
+      setView(moduleId);
+    }
+
+    function togglePolicyFlag(flag) {
+      if (flag === 'privacy') {
+        state.acceptedPrivacy = !state.acceptedPrivacy;
+        localStorage.setItem('ansonix_acc_privacy', String(state.acceptedPrivacy));
+      } else if (flag === 'terms') {
+        state.acceptedTerms = !state.acceptedTerms;
+        localStorage.setItem('ansonix_acc_terms', String(state.acceptedTerms));
+      } else if (flag === 'serviceLogin') {
+        state.acceptedServiceLogin = !state.acceptedServiceLogin;
+        localStorage.setItem('ansonix_acc_login_policy', String(state.acceptedServiceLogin));
+      }
+      render();
+    }
+
+    function acceptAllPolicies(proceedAfter = false) {
+      state.acceptedPrivacy = true;
+      state.acceptedTerms = true;
+      state.acceptedServiceLogin = true;
+      localStorage.setItem('ansonix_acc_privacy', 'true');
+      localStorage.setItem('ansonix_acc_terms', 'true');
+      localStorage.setItem('ansonix_acc_login_policy', 'true');
+
+      if (proceedAfter) {
+        if (state.user) {
+          state.showLoginScreen = false;
+          setView('calculators');
+          showToast('Policies accepted. Welcome to Ansonix.');
+        } else {
+          state.showLoginScreen = true;
+          showToast('Policies accepted. Sign in to access modules.');
+          render();
+        }
+      } else {
+        showToast('All three policies accepted.');
+        render();
+      }
+    }
+
+    async function recordPolicyConsent(uid) {
+      try {
+        await setDoc(
+          doc(db, 'users', uid, 'profile', 'policy_consent'),
+          {
+            acceptedPrivacy: true,
+            acceptedTerms: true,
+            acceptedServiceLogin: true,
+            acceptedAt: serverTimestamp(),
+          },
+          { merge: true }
+        );
+      } catch {
+        // Non-blocking
+      }
+    }
+
+    async function handleEmailAuth(mode, email, password) {
+      state.authError = '';
+      state.authNotice = '';
+      state.authBusy = true;
+      render();
+      try {
+        const cred =
+          mode === 'login'
+            ? await signInWithEmailAndPassword(auth, email, password)
+            : await createUserWithEmailAndPassword(auth, email, password);
+        if (cred?.user?.uid) {
+          await recordPolicyConsent(cred.user.uid);
+        }
+        state.showLoginScreen = false;
+        if (!GATED_MODULES.includes(state.activeView)) {
+          state.activeView = 'calculators';
+          window.location.hash = 'view=calculators';
+        }
+        trackEvent('auth_email_success', { mode });
+        showToast('Signed in successfully.');
+      } catch (err) {
+        state.authError = err?.message || 'Email authentication failed.';
+      } finally {
+        state.authBusy = false;
+        render();
+      }
+    }
+
+    async function handleGoogleAuth() {
+      state.authError = '';
+      state.authNotice = '';
+      state.authBusy = true;
+      render();
+      try {
+        const cred = await signInWithPopup(auth, googleProvider);
+        if (cred?.user?.uid) {
+          await recordPolicyConsent(cred.user.uid);
+        }
+        state.showLoginScreen = false;
+        if (!GATED_MODULES.includes(state.activeView)) {
+          state.activeView = 'calculators';
+          window.location.hash = 'view=calculators';
+        }
+        trackEvent('auth_google_success');
+        showToast('Signed in with Google.');
+      } catch (err) {
+        state.authError = err?.message || 'Google sign-in failed.';
+      } finally {
+        state.authBusy = false;
+        render();
+      }
+    }
+
+    async function handleSignOut() {
+      try {
+        await signOut(auth);
+        state.showLoginScreen = false;
+        setView('home');
+        trackEvent('auth_sign_out');
+        showToast('Signed out.');
+      } catch (err) {
+        showToast(`Sign-out error: ${err?.message || 'Unknown error'}`);
+      }
+    }
+
+    async function toggleBookmark(itemKey, title) {
+      const exists = state.savedIds.includes(itemKey);
+      state.savedIds = exists
+        ? state.savedIds.filter((k) => k !== itemKey)
+        : [...state.savedIds, itemKey];
+      localStorage.setItem('ansonix_saved_ids', JSON.stringify(state.savedIds));
+      trackEvent('toggle_bookmark', { item_key: itemKey, action: exists ? 'remove' : 'save' });
+
+      if (state.user) {
+        try {
+          const ref = doc(db, 'users', state.user.uid, 'bookmarks', encodeURIComponent(itemKey));
+          if (exists) {
+            await deleteDoc(ref);
+          } else {
+            await setDoc(ref, {
+              itemKey,
+              title,
+              updatedAt: serverTimestamp(),
+            });
+          }
+        } catch {
+          // Fallback to local bookmark state
+        }
+      }
+      showToast(exists ? `Removed "${title}"` : `Saved "${title}"`);
+      render();
+    }
+
+    async function seedFirestoreCatalog() {
+      if (!state.user) {
+        showToast('Sign in first to seed Firestore collections.');
+        return;
+      }
+      state.seeding = true;
+      render();
+      try {
+        const batch = writeBatch(db);
+        INITIAL_SARKARI_UPDATES.forEach((item) => {
+          batch.set(doc(db, 'sarkari_updates', item.id), item);
+        });
+        INITIAL_TECH_GUIDES.forEach((item) => {
+          batch.set(doc(db, 'tech_guides', item.id), item);
+        });
+        INITIAL_AI_TOOLS.forEach((item) => {
+          batch.set(doc(db, 'ai_tools', item.id), item);
+        });
+        INITIAL_RECIPES.forEach((item) => {
+          batch.set(doc(db, 'recipes', item.id), item);
+        });
+        await batch.commit();
+        trackEvent('firestore_seed_success');
+        showToast('Seeded authentic portal collections into Firestore.');
+      } catch (err) {
+        showToast(`Seed notice: ${err?.message || 'Check Firestore rules'}`);
+      } finally {
+        state.seeding = false;
+        render();
+      }
+    }
+
+    async function copyToClipboard(key, text) {
+      try {
+        await navigator.clipboard.writeText(text);
+        state.copiedKey = key;
+        render();
+        setTimeout(() => {
+          state.copiedKey = '';
+          render();
+        }, 1800);
+      } catch {
+        showToast('Copy failed in browser clipboard context.');
+      }
+    }
+
+    // ------------------------------------------------------------------------
+    // 6. CLIENT-SIDE CANVAS PROCESSORS (IMAGE COMPRESSOR & 3.5x4.5cm PASSPORT)
+    // ------------------------------------------------------------------------
+    function runImageCompression() {
+      if (!state.compOriginalUrl || !state.compOriginalFile) return;
+      const img = new Image();
+      img.onload = () => {
+        const maxW = Math.max(100, Number(state.compMaxWidth) || 1280);
+        const scale = img.width > maxW ? maxW / img.width : 1;
+        const w = Math.max(1, Math.round(img.width * scale));
+        const h = Math.max(1, Math.round(img.height * scale));
+
+        const canvas = document.createElement('canvas');
+        canvas.width = w;
+        canvas.height = h;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, w, h);
+
+        const mime = state.compOriginalFile.type === 'image/png' ? 'image/jpeg' : state.compOriginalFile.type;
+        canvas.toBlob(
+          (blob) => {
+            if (!blob) return;
+            state.compCompressedSize = blob.size;
+            if (state.compCompressedUrl) URL.revokeObjectURL(state.compCompressedUrl);
+            state.compCompressedUrl = URL.createObjectURL(blob);
+            render();
+          },
+          mime,
+          Number(state.compQuality) || 0.75
+        );
+      };
+      img.src = state.compOriginalUrl;
+    }
+
+    function runPassportCrop() {
+      if (!state.passSourceUrl) return;
+      const PASSPORT_W = 413; // 3.5cm at ~300 DPI
+      const PASSPORT_H = 531; // 4.5cm at ~300 DPI
+
+      const img = new Image();
+      img.onload = () => {
+        const single = document.createElement('canvas');
+        single.width = PASSPORT_W;
+        single.height = PASSPORT_H;
+        const ctx = single.getContext('2d');
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, 0, PASSPORT_W, PASSPORT_H);
+        ctx.filter = `brightness(${Number(state.passBrightness) || 105}%)`;
+
+        const baseScale = Math.max(PASSPORT_W / img.width, PASSPORT_H / img.height);
+        const drawW = img.width * baseScale * (Number(state.passZoom) || 1);
+        const drawH = img.height * baseScale * (Number(state.passZoom) || 1);
+        const dx = (PASSPORT_W - drawW) / 2 + (Number(state.passOffsetX) || 0);
+        const dy = (PASSPORT_H - drawH) / 2 + (Number(state.passOffsetY) || 0);
+        ctx.drawImage(img, dx, dy, drawW, drawH);
+
+        if (state.passSheetMode === 'sheet4') {
+          const pad = 24;
+          const sheet = document.createElement('canvas');
+          sheet.width = PASSPORT_W * 2 + pad * 3;
+          sheet.height = PASSPORT_H * 2 + pad * 3;
+          const sCtx = sheet.getContext('2d');
+          sCtx.fillStyle = '#ffffff';
+          sCtx.fillRect(0, 0, sheet.width, sheet.height);
+
+          const coords = [
+            [pad, pad],
+            [pad * 2 + PASSPORT_W, pad],
+            [pad, pad * 2 + PASSPORT_H],
+            [pad * 2 + PASSPORT_W, pad * 2 + PASSPORT_H],
+          ];
+          coords.forEach(([px, py]) => {
+            sCtx.drawImage(single, px, py);
+            sCtx.strokeStyle = '#cbd5e1';
+            sCtx.lineWidth = 2;
+            sCtx.strokeRect(px, py, PASSPORT_W, PASSPORT_H);
+          });
+          state.passOutputUrl = sheet.toDataURL('image/jpeg', 0.95);
+        } else {
+          state.passOutputUrl = single.toDataURL('image/jpeg', 0.95);
+        }
+        render();
+      };
+      img.src = state.passSourceUrl;
+    }
+
+    // ------------------------------------------------------------------------
+    // 7. COMPUTATION HELPERS (EMI, SIP, TAX, AGE, BMI/CALORIES)
+    // ------------------------------------------------------------------------
+    function computeEmiDetails(P, annualRate, years) {
+      const principal = Math.max(1000, Number(P) || 0);
+      const r = Math.max(0.1, Number(annualRate) || 0) / 12 / 100;
+      const months = Math.max(1, Math.round((Number(years) || 1) * 12));
+      const emi = (principal * r * Math.pow(1 + r, months)) / (Math.pow(1 + r, months) - 1);
+
+      let bal = principal;
+      const monthlyRows = [];
+      for (let m = 1; m <= months; m++) {
+        const interestPaid = bal * r;
+        const principalPaid = Math.min(bal, emi - interestPaid);
+        bal = Math.max(0, bal - principalPaid);
+        monthlyRows.push({ month: m, principalPaid, interestPaid, balance: bal });
+      }
+
+      const yearlyRows = [];
+      for (let y = 0; y < Math.ceil(months / 12); y++) {
+        const slice = monthlyRows.slice(y * 12, (y + 1) * 12);
+        yearlyRows.push({
+          year: y + 1,
+          principalPaid: slice.reduce((s, row) => s + row.principalPaid, 0),
+          interestPaid: slice.reduce((s, row) => s + row.interestPaid, 0),
+          balance: slice[slice.length - 1]?.balance ?? 0,
+        });
+      }
+
+      const totalPayable = emi * months;
+      const totalInterest = Math.max(0, totalPayable - principal);
+      return { emi, totalInterest, totalPayable, monthlyRows, yearlyRows };
+    }
+
+    function computeSipDetails(monthlyAmt, annualRate, years) {
+      const P = Math.max(100, Number(monthlyAmt) || 0);
+      const i = Math.max(0.1, Number(annualRate) || 0) / 12 / 100;
+      const yrs = Math.max(1, Math.min(45, Math.round(Number(years) || 1)));
+      const rows = [];
+      for (let y = 1; y <= yrs; y++) {
+        const n = y * 12;
+        const value = P * ((Math.pow(1 + i, n) - 1) / i) * (1 + i);
+        const invested = P * n;
+        rows.push({ year: y, invested, returns: Math.max(0, value - invested), value });
+      }
+      const last = rows[rows.length - 1] || { invested: 0, returns: 0, value: 0 };
+      return { ...last, rows };
+    }
+
+    function computeTaxDetails(grossIncome, deductions) {
+      const gross = Math.max(0, Number(grossIncome) || 0);
+      const ded = Math.max(0, Number(deductions) || 0);
+      const taxable = Math.max(0, gross - ded);
+
+      const slabs = [
+        [0, 400000, 0],
+        [400000, 800000, 0.05],
+        [800000, 1200000, 0.1],
+        [1200000, 1600000, 0.15],
+        [1600000, 2000000, 0.2],
+        [2000000, 2400000, 0.25],
+        [2400000, Infinity, 0.3],
+      ];
+
+      let slabTax = 0;
+      for (const [min, max, rate] of slabs) {
+        if (taxable > min) {
+          slabTax += Math.max(0, Math.min(taxable, max) - min) * rate;
+        }
+      }
+      const rebate87A = taxable <= 1200000 ? Math.min(slabTax, 60000) : 0;
+      const afterRebate = Math.max(0, slabTax - rebate87A);
+      const cess = afterRebate * 0.04;
+      const totalTax = afterRebate + cess;
+      return {
+        taxable,
+        rebate87A,
+        cess,
+        totalTax,
+        takeHome: Math.max(0, gross - totalTax),
+        effectiveRate: gross > 0 ? (totalTax / gross) * 100 : 0,
+      };
+    }
+
+    function computeAgeDetails(dobStr, targetStr) {
+      const birth = new Date(`${dobStr}T00:00:00`);
+      const end = new Date(`${targetStr}T00:00:00`);
+      if (Number.isNaN(birth.getTime()) || Number.isNaN(end.getTime()) || end < birth) return null;
+
+      let years = end.getFullYear() - birth.getFullYear();
+      let months = end.getMonth() - birth.getMonth();
+      let days = end.getDate() - birth.getDate();
+
+      if (days < 0) {
+        days += new Date(end.getFullYear(), end.getMonth(), 0).getDate();
+        months -= 1;
+      }
+      if (months < 0) {
+        months += 12;
+        years -= 1;
+      }
+
+      const diffDays = Math.floor((end.getTime() - birth.getTime()) / (1000 * 60 * 60 * 24));
+      let nextBday = new Date(end.getFullYear(), birth.getMonth(), birth.getDate());
+      if (nextBday < end) nextBday = new Date(end.getFullYear() + 1, birth.getMonth(), birth.getDate());
+      const daysUntilBirthday = Math.ceil((nextBday.getTime() - end.getTime()) / (1000 * 60 * 60 * 24));
+
+      return {
+        years,
+        months,
+        days,
+        totalMonths: years * 12 + months,
+        totalWeeks: Math.floor(diffDays / 7),
+        totalDays: diffDays,
+        daysUntilBirthday,
+      };
+    }
+
+    function computeHealthMetrics() {
+      const hCm =
+        state.healthUnit === 'metric'
+          ? Math.max(50, Number(state.healthHeightCm) || 170)
+          : Math.max(50, ((Number(state.healthHeightFt) || 5) * 12 + (Number(state.healthHeightIn) || 0)) * 2.54);
+      const wKg =
+        state.healthUnit === 'metric'
+          ? Math.max(20, Number(state.healthWeightKg) || 70)
+          : Math.max(20, (Number(state.healthWeightLbs) || 150) * 0.45359237);
+      const yrs = Math.max(5, Math.min(110, Number(state.healthAge) || 25));
+
+      const bmi = wKg / Math.pow(hCm / 100, 2);
+      let category = 'Normal Weight';
+      if (bmi < 18.5) category = 'Underweight';
+      else if (bmi >= 25 && bmi < 30) category = 'Overweight';
+      else if (bmi >= 30) category = 'Obese';
+
+      const bmr =
+        state.healthGender === 'male'
+          ? 10 * wKg + 6.25 * hCm - 5 * yrs + 5
+          : 10 * wKg + 6.25 * hCm - 5 * yrs - 161;
+      const tdee = bmr * (Number(state.healthActivity) || 1.55);
+
+      return {
+        bmi,
+        category,
+        bmr,
+        tdee,
+        lossCals: Math.max(1200, tdee - 450),
+        gainCals: tdee + 300,
+      };
+    }
+
+    // ------------------------------------------------------------------------
+    // 8. HTML VIEW RENDERERS
+    // ------------------------------------------------------------------------
+    function renderHeader() {
+      const isLegal =
+        state.activeView === 'privacy' ||
+        state.activeView === 'terms' ||
+        state.activeView === 'service-login';
+
+      const navItems = [
+        { id: 'home', label: 'Long Home' },
+        { id: 'calculators', label: 'Calculators & Tools' },
+        { id: 'sarkari', label: 'Sarkari Yojana & Jobs' },
+        { id: 'tech', label: 'Tech & AI Hub' },
+        { id: 'health', label: 'Health & Remedies' },
+        { id: 'recipes', label: 'Recipes Hub' },
+      ];
+
+      const legalItems = [
+        { id: 'privacy', label: 'Privacy Policy' },
+        { id: 'terms', label: 'Terms & Conditions' },
+        { id: 'service-login', label: 'Service & Login Policy' },
+      ];
+
+      return `
+        <header class="site-header">
+          <div class="header-top">
+            <button type="button" class="brand-btn" data-action="go-home">
+              <span class="brand-mark">A</span>
+              <span>
+                <span class="brand-title">Ansonix</span>
+                <span class="brand-sub">ansonix.online • Bina Login Seva Nahi</span>
+              </span>
+            </button>
+
+            ${
+              state.user && !isLegal && !state.showLoginScreen && state.activeView !== 'home'
+                ? `
+                  <div class="search-wrap">
+                    <span class="search-icon">🔍</span>
+                    <input
+                      id="global-search-input"
+                      type="search"
+                      class="search-input"
+                      value="${escapeHtml(state.globalSearch)}"
+                      placeholder="Search schemes, guides, remedies, recipes..."
+                    />
+                  </div>
+                `
+                : ''
+            }
+
+            <div class="header-actions">
+              <button type="button" class="btn btn-outline" data-action="share-link">Share</button>
+              ${
+                state.user
+                  ? `<button type="button" class="btn btn-danger" data-action="sign-out">Sign Out (${escapeHtml(
+                      state.user.email?.split('@')[0] || 'Member'
+                    )})</button>`
+                  : `<button type="button" class="btn btn-primary" data-action="open-login">Service Login</button>`
+              }
+            </div>
+          </div>
+
+          <nav class="nav-strip" aria-label="Primary navigation">
+            <div class="nav-strip-inner">
+              ${navItems
+                .map((n) => {
+                  const active = !state.showLoginScreen && state.activeView === n.id;
+                  return `<button type="button" class="nav-pill ${active ? 'active' : ''}" data-action="nav-module" data-target="${n.id}">${escapeHtml(n.label)}</button>`;
+                })
+                .join('')}
+              <span class="nav-divider"></span>
+              ${legalItems
+                .map((l) => {
+                  const active = !state.showLoginScreen && state.activeView === l.id;
+                  return `<button type="button" class="nav-pill legal-pill ${active ? 'active' : ''}" data-action="nav-legal" data-target="${l.id}">${escapeHtml(l.label)}</button>`;
+                })
+                .join('')}
+            </div>
+          </nav>
+        </header>
+      `;
+    }
+
+    function renderLongHome() {
+      const quickEmi = computeEmiDetails(state.quickLoan, state.quickRate, state.quickYears).emi;
+      const hM = Math.max(0.5, (Number(state.quickHeightCm) || 170) / 100);
+      const wKg = Math.max(20, Number(state.quickWeightKg) || 68);
+      const quickBmiVal = wKg / (hM * hM);
+      let quickBmiLabel = 'Normal';
+      if (quickBmiVal < 18.5) quickBmiLabel = 'Underweight';
+      else if (quickBmiVal >= 25 && quickBmiVal < 30) quickBmiLabel = 'Overweight';
+      else if (quickBmiVal >= 30) quickBmiLabel = 'Obese';
+
+      return `
+        <div class="home-sticky-nav">
+          <button type="button" class="anchor-btn" data-scroll="sec-overview">Overview</button>
+          <button type="button" class="anchor-btn" data-scroll="sec-widgets">Quick EMI &amp; BMI</button>
+          <button type="button" class="anchor-btn" data-scroll="sec-modules">5 Core Modules</button>
+          <button type="button" class="anchor-btn" data-scroll="sec-sarkari">Sarkari Yojana &amp; Jobs</button>
+          <button type="button" class="anchor-btn" data-scroll="sec-knowledge">Tech, Health &amp; Recipes</button>
+          <button type="button" class="anchor-btn" data-scroll="sec-standards">SEO &amp; AdSense Standards</button>
+          <button type="button" class="anchor-btn" data-scroll="sec-faq">FAQ</button>
+        </div>
+
+        <section id="sec-overview" class="hero-banner section-block" style="margin-top:0;">
+          <span class="badge badge-indigo">Ansonix Utility &amp; Knowledge Hub • Single-File HTML5</span>
+          <h1>Calculators, Sarkari Yojana, Tech Tutorials, Wellness &amp; Regional Recipes</h1>
+          <p>
+            An evergreen, mobile-first utility and content portal built with semantic HTML5, responsive CSS3, and modular
+            ES modules integrated with Firebase Authentication, Cloud Firestore, and Firebase Analytics.
+          </p>
+
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;">
+            ${
+              state.user
+                ? `<button type="button" class="btn btn-primary" data-action="nav-module" data-target="calculators">Open Calculators &amp; Tools →</button>`
+                : `<button type="button" class="btn btn-primary" data-action="open-login">Sign In (Email / Google) to Open Modules</button>`
+            }
+            <button type="button" class="btn btn-dark-ghost" data-action="nav-legal" data-target="privacy">Privacy Policy</button>
+            <button type="button" class="btn btn-dark-ghost" data-action="nav-legal" data-target="terms">Terms &amp; Conditions</button>
+            <button type="button" class="btn btn-dark-ghost" data-action="nav-legal" data-target="service-login">Service &amp; Login Policy</button>
+          </div>
+
+          <div class="grid-4" style="margin-top:24px;">
+            <div class="stat-tile">
+              <div class="stat-tile-label">Calculators &amp; Canvas Tools</div>
+              <div class="stat-tile-val">6 Real-Time Tools</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-tile-label">Sarkari &amp; Exam Entries</div>
+              <div class="stat-tile-val">${state.sarkariUpdates.length} Live Records</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-tile-label">Tech Guides &amp; AI Directory</div>
+              <div class="stat-tile-val">${state.techGuides.length} Guides • ${state.aiTools.length} AI Tools</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-tile-label">Wellness &amp; Recipes</div>
+              <div class="stat-tile-val">${state.yogaPlans.length + state.remedies.length} Health • ${state.recipes.length} Recipes</div>
+            </div>
+          </div>
+        </section>
+
+        <section id="sec-widgets" class="section-block">
+          <div class="section-head">
+            <div class="section-kicker">Interactive Live Widgets</div>
+            <h2 class="section-title">Quick EMI &amp; BMI Calculators</h2>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                <h3 style="margin:0;font-size:17px;">Loan EMI Estimator</h3>
+                <span class="badge badge-indigo">Real-Time</span>
+              </div>
+              <div style="display:grid;gap:12px;">
+                <div>
+                  <label class="field-label" for="home-emi-loan">Principal: ${formatINR(state.quickLoan)}</label>
+                  <input id="home-emi-loan" type="range" min="100000" max="10000000" step="50000" value="${state.quickLoan}" class="range-control" data-bind="quickLoan" data-type="number" />
+                </div>
+                <div class="grid-2" style="gap:10px;">
+                  <div>
+                    <label class="field-label" for="home-emi-rate">Interest Rate (% p.a.)</label>
+                    <input id="home-emi-rate" type="number" min="1" max="30" step="0.1" value="${state.quickRate}" class="input-control" data-bind="quickRate" data-type="number" />
+                  </div>
+                  <div>
+                    <label class="field-label" for="home-emi-years">Tenure (Years)</label>
+                    <input id="home-emi-years" type="number" min="1" max="30" step="1" value="${state.quickYears}" class="input-control" data-bind="quickYears" data-type="number" />
+                  </div>
+                </div>
+                <div class="result-box" style="display:flex;justify-content:space-between;align-items:center;">
+                  <div>
+                    <div style="font-size:12px;color:var(--text-muted);">Monthly EMI</div>
+                    <div class="result-big">${formatINR(quickEmi)}</div>
+                  </div>
+                  <button type="button" class="btn btn-primary" data-action="nav-module" data-target="calculators">Full Suite</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                <h3 style="margin:0;font-size:17px;">Body Mass Index (BMI) Check</h3>
+                <span class="badge badge-emerald">${escapeHtml(quickBmiLabel)}</span>
+              </div>
+              <div style="display:grid;gap:12px;">
+                <div class="grid-2" style="gap:10px;">
+                  <div>
+                    <label class="field-label" for="home-bmi-h">Height (cm)</label>
+                    <input id="home-bmi-h" type="number" min="80" max="240" value="${state.quickHeightCm}" class="input-control" data-bind="quickHeightCm" data-type="number" />
+                  </div>
+                  <div>
+                    <label class="field-label" for="home-bmi-w">Weight (kg)</label>
+                    <input id="home-bmi-w" type="number" min="25" max="250" value="${state.quickWeightKg}" class="input-control" data-bind="quickWeightKg" data-type="number" />
+                  </div>
+                </div>
+                <p style="margin:0;font-size:13px;color:var(--text-body);">
+                  Standard BMI ranges classify below 18.5 as underweight, 18.5–24.9 as normal weight, 25.0–29.9 as overweight, and 30.0+ as obese.
+                </p>
+                <div class="result-box" style="display:flex;justify-content:space-between;align-items:center;">
+                  <div>
+                    <div style="font-size:12px;color:var(--text-muted);">Calculated BMI</div>
+                    <div class="result-big" style="color:var(--emerald);">${quickBmiVal.toFixed(1)} <span style="font-size:14px;">(${escapeHtml(quickBmiLabel)})</span></div>
+                  </div>
+                  <button type="button" class="btn btn-emerald" data-action="nav-module" data-target="health">Health Hub</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="sec-modules" class="section-block">
+          <div class="section-head">
+            <div class="section-kicker">Complete Portal Suite</div>
+            <h2 class="section-title">Five Functional Modules</h2>
+          </div>
+          <div class="grid-3">
+            ${[
+              {
+                id: 'calculators',
+                tag: 'Finance & Utility',
+                title: '1. Micro-Tools & Calculators Suite',
+                desc: 'EMI with yearly/monthly amortization, SIP calculator, Income Tax estimator, Exact Age calculator, HTML5 Canvas Image Compressor, and 3.5x4.5cm Passport Photo Maker.',
+              },
+              {
+                id: 'sarkari',
+                tag: 'Schemes & Exams',
+                title: '2. Sarkari Yojana & Job Updates Portal',
+                desc: 'Filterable cards for Government Schemes (PM-KISAN, PMAY, Ayushman Bharat), Latest Jobs, Admit Cards, and Exam Results synced with Cloud Firestore.',
+              },
+              {
+                id: 'tech',
+                tag: 'How-To & AI Tools',
+                title: '3. Tech Tutorials & AI Directory',
+                desc: 'Copyable step-by-step checklists for PAN-Aadhaar status, encrypted WhatsApp backups, and 2FA passkeys plus a filterable free AI tools directory.',
+              },
+              {
+                id: 'health',
+                tag: 'Wellness & Remedies',
+                title: '4. Health, Fitness & Home Remedies',
+                desc: 'BMI, BMR & daily calorie calculator, structured yoga and diet plans, and searchable traditional home remedies.',
+              },
+              {
+                id: 'recipes',
+                tag: 'Kitchen & Vrat',
+                title: '5. Quick & Regional Recipes Hub',
+                desc: 'Filter by cooking time (including Under 10 Mins) and dietary tags (Vrat/Fasting, North/South Indian, High Protein) with ingredient checklists.',
+              },
+            ]
+              .map(
+                (m) => `
+                  <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+                    <div>
+                      <span class="badge badge-indigo">${escapeHtml(m.tag)}</span>
+                      <h3 style="margin:10px 0 6px;font-size:17px;">${escapeHtml(m.title)}</h3>
+                      <p style="margin:0;font-size:13px;color:var(--text-body);">${escapeHtml(m.desc)}</p>
+                    </div>
+                    <button type="button" class="btn btn-outline" data-action="nav-module" data-target="${m.id}">Open ${escapeHtml(m.tag)} →</button>
+                  </div>
+                `
+              )
+              .join('')}
+          </div>
+        </section>
+
+        <section id="sec-sarkari" class="section-block card">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;">
+            <div>
+              <div class="section-kicker">Public Schemes &amp; Exams</div>
+              <h2 class="section-title">Sarkari Yojana &amp; Recruitment Highlights</h2>
+            </div>
+            <button type="button" class="btn btn-outline" data-action="nav-module" data-target="sarkari">View All (${state.sarkariUpdates.length}) →</button>
+          </div>
+          <div class="grid-3">
+            ${state.sarkariUpdates
+              .slice(0, 3)
+              .map(
+                (item) => `
+                  <div class="result-box">
+                    <span class="badge badge-indigo">${escapeHtml(item.category)}</span>
+                    <h3 style="margin:8px 0 6px;font-size:15px;">${escapeHtml(item.title)}</h3>
+                    <p style="margin:0;font-size:13px;color:var(--text-body);">${escapeHtml(item.summary)}</p>
+                  </div>
+                `
+              )
+              .join('')}
+          </div>
+        </section>
+
+        <section id="sec-knowledge" class="section-block">
+          <div class="section-head">
+            <div class="section-kicker">Daily Knowledge Base</div>
+            <h2 class="section-title">Tech Tutorials, Wellness &amp; Quick Recipes</h2>
+          </div>
+          <div class="grid-3">
+            <div class="card">
+              <h3 style="margin:0 0 10px;font-size:16px;">Tech How-To Guides</h3>
+              <ul style="margin:0;padding-left:18px;font-size:13px;color:var(--text-body);display:grid;gap:8px;">
+                ${state.techGuides.map((g) => `<li><strong>${escapeHtml(g.title)}</strong> (${escapeHtml(g.readTime)})</li>`).join('')}
+              </ul>
+              <button type="button" class="btn btn-outline" style="margin-top:14px;" data-action="nav-module" data-target="tech">Open Tech &amp; AI Hub →</button>
+            </div>
+
+            <div class="card">
+              <h3 style="margin:0 0 10px;font-size:16px;">Yoga Plans &amp; Remedies</h3>
+              <ul style="margin:0;padding-left:18px;font-size:13px;color:var(--text-body);display:grid;gap:8px;">
+                ${state.yogaPlans.map((p) => `<li><strong>${escapeHtml(p.goal)}:</strong> ${escapeHtml(p.title)}</li>`).join('')}
+              </ul>
+              <button type="button" class="btn btn-outline" style="margin-top:14px;" data-action="nav-module" data-target="health">Open Health &amp; Remedies →</button>
+            </div>
+
+            <div class="card">
+              <h3 style="margin:0 0 10px;font-size:16px;">Quick &amp; Vrat/Regional Recipes</h3>
+              <ul style="margin:0;padding-left:18px;font-size:13px;color:var(--text-body);display:grid;gap:8px;">
+                ${state.recipes
+                  .slice(0, 3)
+                  .map(
+                    (r) =>
+                      `<li><strong>${escapeHtml(r.title)}</strong> — <span style="color:var(--text-muted);">${escapeHtml(r.cookTimeCategory)}</span></li>`
+                  )
+                  .join('')}
+              </ul>
+              <button type="button" class="btn btn-outline" style="margin-top:14px;" data-action="nav-module" data-target="recipes">Open Recipes Hub →</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="sec-standards" class="section-block card">
+          <div class="section-head">
+            <div class="section-kicker">Performance &amp; Search Readiness</div>
+            <h2 class="section-title">SEO, AdSense Readiness &amp; Client-Side Privacy Standards</h2>
+          </div>
+          <div class="grid-3">
+            <div class="result-box">
+              <h3 style="margin:0 0 6px;font-size:15px;">Dynamic Meta &amp; JSON-LD Schema</h3>
+              <p style="margin:0;font-size:13px;color:var(--text-body);">
+                Updates page title, meta description, hash URLs, and WebApplication / FAQPage JSON-LD structured data per view.
+              </p>
+            </div>
+            <div class="result-box">
+              <h3 style="margin:0 0 6px;font-size:15px;">AdSense Policy &amp; Transparency</h3>
+              <p style="margin:0;font-size:13px;color:var(--text-body);">
+                Provides dedicated long-form Privacy Policy, Terms &amp; Conditions, and Service &amp; Login Policy pages with clear navigation and disclaimers.
+              </p>
+            </div>
+            <div class="result-box">
+              <h3 style="margin:0 0 6px;font-size:15px;">Local Canvas &amp; Firebase SDK</h3>
+              <p style="margin:0;font-size:13px;color:var(--text-body);">
+                Runs image compression and 3.5x4.5cm passport photo resizing in browser memory while syncing catalog &amp; bookmarks via Firebase Modular SDK (v10+).
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="sec-faq" class="section-block card">
+          <div class="section-head">
+            <div class="section-kicker">Help Center</div>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+          </div>
+          <div>
+            ${HOME_FAQS
+              .map((item, idx) => {
+                const expanded = state.openFaqIdx === idx;
+                return `
+                  <div class="faq-item">
+                    <button type="button" class="faq-trigger" data-action="toggle-faq" data-idx="${idx}">
+                      <span>${escapeHtml(item.q)}</span>
+                      <span>${expanded ? '−' : '+'}</span>
+                    </button>
+                    ${expanded ? `<div class="faq-answer">${escapeHtml(item.a)}</div>` : ''}
+                  </div>
+                `;
+              })
+              .join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderLegalView() {
+      const docObj = LEGAL_DOCS[state.activeView] || LEGAL_DOCS.privacy;
+      const allAccepted = state.acceptedPrivacy && state.acceptedTerms && state.acceptedServiceLogin;
+
+      return `
+        <div style="display:grid;gap:20px;">
+          <div class="card" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+            <div>
+              <div class="section-kicker">Legal &amp; Governance Documentation</div>
+              <h2 style="margin:2px 0 0;font-size:20px;">Privacy Policy, Terms &amp; Conditions &amp; Service Login Policy</h2>
+            </div>
+            <div class="chip-row">
+              <button type="button" class="chip-btn ${state.activeView === 'privacy' ? 'active' : ''}" data-action="nav-legal" data-target="privacy">Privacy Policy</button>
+              <button type="button" class="chip-btn ${state.activeView === 'terms' ? 'active' : ''}" data-action="nav-legal" data-target="terms">Terms &amp; Conditions</button>
+              <button type="button" class="chip-btn ${state.activeView === 'service-login' ? 'active' : ''}" data-action="nav-legal" data-target="service-login">Service &amp; Login Policy</button>
+            </div>
+          </div>
+
+          <div class="split-12" style="align-items:start;">
+            <aside class="card col-4" style="display:grid;gap:16px;">
+              <div style="font-weight:700;font-size:14px;">Table of Contents</div>
+              <div style="display:grid;gap:6px;">
+                ${docObj.sections
+                  .map(
+                    (s) =>
+                      `<button type="button" class="anchor-btn" style="text-align:left;padding:8px 10px;" data-scroll="${s.anchor}">${escapeHtml(s.heading)}</button>`
+                  )
+                  .join('')}
+              </div>
+
+              <div style="border-top:1px solid var(--border-light);padding-top:14px;display:grid;gap:10px;font-size:12px;">
+                <div style="font-weight:700;color:var(--text-muted);text-transform:uppercase;">Policy Acceptance</div>
+                <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;">
+                  <input type="checkbox" ${state.acceptedPrivacy ? 'checked' : ''} data-policy="privacy" />
+                  <span>I accept the Privacy Policy</span>
+                </label>
+                <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;">
+                  <input type="checkbox" ${state.acceptedTerms ? 'checked' : ''} data-policy="terms" />
+                  <span>I accept the Terms &amp; Conditions</span>
+                </label>
+                <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;">
+                  <input type="checkbox" ${state.acceptedServiceLogin ? 'checked' : ''} data-policy="serviceLogin" />
+                  <span>I accept the Service &amp; Login Policy ("Bina Login Seva Nahi")</span>
+                </label>
+
+                <button type="button" class="btn btn-primary" data-action="accept-all-proceed">
+                  ${state.user ? 'Accept All &amp; Open Modules' : 'Accept All &amp; Go to Login'}
+                </button>
+                ${
+                  allAccepted
+                    ? `<div class="alert alert-success">All three policies are accepted.</div>`
+                    : ''
+                }
+              </div>
+            </aside>
+
+            <article class="card card-lg col-8" style="display:grid;gap:22px;">
+              <div style="border-bottom:1px solid var(--border-light);padding-bottom:16px;">
+                <span class="badge badge-indigo">${escapeHtml(docObj.badge)}</span>
+                <h1 style="margin:10px 0 6px;font-size:26px;line-height:1.25;">${escapeHtml(docObj.title)}</h1>
+                <div style="font-size:12px;color:var(--text-muted);font-weight:600;">${escapeHtml(docObj.effectiveDate)}</div>
+                <p style="margin:12px 0 0;font-size:14px;color:var(--text-body);">${escapeHtml(docObj.intro)}</p>
+              </div>
+
+              ${docObj.sections
+                .map(
+                  (sec) => `
+                    <section id="${sec.anchor}" style="scroll-margin-top:150px;">
+                      <h2 style="margin:0 0 8px;font-size:18px;">${escapeHtml(sec.heading)}</h2>
+                      ${sec.paragraphs
+                        .map((p) => `<p style="margin:0 0 10px;font-size:14px;color:var(--text-body);">${escapeHtml(p)}</p>`)
+                        .join('')}
+                    </section>
+                  `
+                )
+                .join('')}
+            </article>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderLoginScreen() {
+      const allAccepted = state.acceptedPrivacy && state.acceptedTerms && state.acceptedServiceLogin;
+
+      return `
+        <div style="max-width:920px;margin:0 auto;display:grid;gap:20px;">
+          <div class="hero-banner" style="padding:26px;">
+            <span class="badge badge-amber">Bina Login Seva Nahi • Email &amp; Google Sign-In</span>
+            <h1 style="font-size:28px;margin-top:10px;">Sign In to Ansonix Utility &amp; Knowledge Hub</h1>
+            <p style="font-size:14px;">
+              Accept the required policies and sign in with Email/Password or Google to access calculators, image/passport tools, Sarkari Yojana updates, tech &amp; AI hubs, wellness guides, and recipes.
+            </p>
+          </div>
+
+          <div class="split-12" style="align-items:start;">
+            <div class="card col-5" style="display:grid;gap:14px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <h2 style="margin:0;font-size:16px;">1. Policy Acceptance</h2>
+                <button type="button" class="chip-btn" data-action="accept-all-only">Accept All</button>
+              </div>
+
+              <div class="result-box" style="padding:12px;display:grid;gap:6px;font-size:12px;">
+                <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;font-weight:600;">
+                  <input type="checkbox" ${state.acceptedPrivacy ? 'checked' : ''} data-policy="privacy" />
+                  <span>I agree to the Privacy Policy</span>
+                </label>
+                <button type="button" class="footer-link-btn" style="padding-left:22px;color:var(--primary);font-weight:600;" data-action="nav-legal" data-target="privacy">Read Privacy Policy →</button>
+              </div>
+
+              <div class="result-box" style="padding:12px;display:grid;gap:6px;font-size:12px;">
+                <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;font-weight:600;">
+                  <input type="checkbox" ${state.acceptedTerms ? 'checked' : ''} data-policy="terms" />
+                  <span>I agree to the Terms &amp; Conditions</span>
+                </label>
+                <button type="button" class="footer-link-btn" style="padding-left:22px;color:var(--primary);font-weight:600;" data-action="nav-legal" data-target="terms">Read Terms &amp; Conditions →</button>
+              </div>
+
+              <div class="result-box" style="padding:12px;display:grid;gap:6px;font-size:12px;">
+                <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;font-weight:600;">
+                  <input type="checkbox" ${state.acceptedServiceLogin ? 'checked' : ''} data-policy="serviceLogin" />
+                  <span>I agree to the Service &amp; Login Policy ("Bina Login Seva Nahi")</span>
+                </label>
+                <button type="button" class="footer-link-btn" style="padding-left:22px;color:var(--primary);font-weight:600;" data-action="nav-legal" data-target="service-login">Read Service &amp; Login Policy →</button>
+              </div>
+
+              ${
+                !allAccepted
+                  ? `<div class="alert alert-warn">Please accept all three policies above to enable sign-in.</div>`
+                  : `<div class="alert alert-success">Policies accepted. Ready to sign in.</div>`
+              }
+            </div>
+
+            <div class="card col-7" style="display:grid;gap:16px;">
+              <div>
+                <h2 style="margin:0;font-size:16px;">2. Authenticate via Firebase (ansonix-e1c5b)</h2>
+                <p style="margin:4px 0 0;font-size:12px;color:var(--text-muted);">
+                  Supports Email/Password and Google Sign-In.
+                </p>
+              </div>
+
+              <div class="grid-2" style="gap:8px;">
+                <button type="button" class="btn ${state.authMethod === 'email' ? 'btn-primary' : 'btn-outline'}" data-action="auth-method" data-method="email">Email &amp; Password</button>
+                <button type="button" class="btn ${state.authMethod === 'google' ? 'btn-primary' : 'btn-outline'}" data-action="auth-method" data-method="google">Google Sign-In</button>
+              </div>
+
+              ${state.authError ? `<div class="alert alert-error">${escapeHtml(state.authError)}</div>` : ''}
+              ${state.authNotice ? `<div class="alert alert-info">${escapeHtml(state.authNotice)}</div>` : ''}
+
+              ${
+                state.authMethod === 'email'
+                  ? `
+                    <div style="display:grid;gap:12px;">
+                      <div class="chip-row">
+                        <button type="button" class="chip-btn ${state.emailMode === 'login' ? 'active' : ''}" data-action="email-mode" data-mode="login">Sign In</button>
+                        <button type="button" class="chip-btn ${state.emailMode === 'signup' ? 'active' : ''}" data-action="email-mode" data-mode="signup">Create Account</button>
+                      </div>
+                      <form id="email-auth-form" style="display:grid;gap:12px;">
+                        <div>
+                          <label class="field-label" for="auth-email">Email Address</label>
+                          <input id="auth-email" type="email" required class="input-control" value="${escapeHtml(state.loginEmail)}" placeholder="user@example.com" />
+                        </div>
+                        <div>
+                          <label class="field-label" for="auth-password">Password (min 6 characters)</label>
+                          <input id="auth-password" type="password" required minlength="6" class="input-control" value="${escapeHtml(state.loginPassword)}" placeholder="••••••••" />
+                        </div>
+                        <button type="submit" class="btn btn-primary" ${state.authBusy || !allAccepted ? 'disabled' : ''}>
+                          ${state.authBusy ? 'Authenticating...' : state.emailMode === 'login' ? 'Sign In with Email' : 'Register &amp; Sign In'}
+                        </button>
+                      </form>
+                    </div>
+                  `
+                  : `
+                    <div style="display:grid;gap:12px;padding:8px 0;">
+                      <p style="margin:0;font-size:13px;color:var(--text-body);">
+                        Continue with your Google account using Firebase Authentication popup.
+                      </p>
+                      <button type="button" class="btn btn-outline" style="padding:12px 16px;" data-action="google-sign-in" ${state.authBusy || !allAccepted ? 'disabled' : ''}>
+                        ${state.authBusy ? 'Opening Google...' : 'Continue with Google'}
+                      </button>
+                    </div>
+                  `
+              }
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCalculatorsModule() {
+      const toolTabs = [
+        { id: 'emi', label: 'EMI Calculator', sub: 'Amortization' },
+        { id: 'sip', label: 'SIP Return', sub: 'Compounding' },
+        { id: 'tax', label: 'Income Tax', sub: 'FY 2025-26 Slab' },
+        { id: 'age', label: 'Exact Age', sub: 'Y / M / D' },
+        { id: 'compress', label: 'Image Compressor', sub: 'HTML5 Canvas' },
+        { id: 'passport', label: 'Passport Photo', sub: '3.5×4.5cm' },
+      ];
+
+      const isSaved = state.savedIds.includes(`tool:${state.activeTool}`);
+
+      let toolBody = '';
+      if (state.activeTool === 'emi') {
+        const emiData = computeEmiDetails(state.emiPrincipal, state.emiRate, state.emiYears);
+        const rows = state.emiScheduleMode === 'yearly' ? emiData.yearlyRows : emiData.monthlyRows;
+        toolBody = `
+          <div class="card" style="display:grid;gap:20px;">
+            <div class="split-12">
+              <div class="col-7" style="display:grid;gap:16px;">
+                <div>
+                  <label class="field-label" for="emi-p">Loan Principal: ${formatINR(state.emiPrincipal)}</label>
+                  <input id="emi-p" type="range" min="50000" max="20000000" step="25000" value="${state.emiPrincipal}" class="range-control" data-bind="emiPrincipal" data-type="number" />
+                </div>
+                <div>
+                  <label class="field-label" for="emi-r">Annual Interest Rate: ${state.emiRate}%</label>
+                  <input id="emi-r" type="range" min="5" max="24" step="0.1" value="${state.emiRate}" class="range-control" data-bind="emiRate" data-type="number" />
+                </div>
+                <div>
+                  <label class="field-label" for="emi-y">Tenure: ${state.emiYears} Years (${state.emiYears * 12} Months)</label>
+                  <input id="emi-y" type="range" min="1" max="30" step="1" value="${state.emiYears}" class="range-control" data-bind="emiYears" data-type="number" />
+                </div>
+              </div>
+              <div class="result-box col-5" style="display:grid;gap:10px;align-content:space-between;">
+                <div>
+                  <div style="font-size:12px;color:var(--text-muted);font-weight:700;">MONTHLY EMI</div>
+                  <div class="result-big">${formatINR(emiData.emi)}</div>
+                </div>
+                <div style="border-top:1px solid var(--border-light);padding-top:10px;font-size:13px;display:grid;gap:6px;">
+                  <div style="display:flex;justify-content:space-between;"><span>Principal</span><strong>${formatINR(state.emiPrincipal)}</strong></div>
+                  <div style="display:flex;justify-content:space-between;"><span>Total Interest</span><strong style="color:var(--amber);">${formatINR(emiData.totalInterest)}</strong></div>
+                  <div style="display:flex;justify-content:space-between;border-top:1px solid var(--border-light);padding-top:6px;"><span>Total Payable</span><strong>${formatINR(emiData.totalPayable)}</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <div style="border-top:1px solid var(--border-light);padding-top:16px;">
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;">
+                <h3 style="margin:0;font-size:16px;">Amortization Schedule</h3>
+                <div class="chip-row">
+                  <button type="button" class="chip-btn ${state.emiScheduleMode === 'yearly' ? 'active' : ''}" data-action="emi-mode" data-mode="yearly">Yearly</button>
+                  <button type="button" class="chip-btn ${state.emiScheduleMode === 'monthly' ? 'active' : ''}" data-action="emi-mode" data-mode="monthly">Monthly</button>
+                </div>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>${state.emiScheduleMode === 'yearly' ? 'Year' : 'Month'}</th>
+                      <th>Principal Paid</th>
+                      <th>Interest Paid</th>
+                      <th>Closing Balance</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    ${rows
+                      .map(
+                        (r) => `
+                          <tr>
+                            <td><strong>${state.emiScheduleMode === 'yearly' ? `Year ${r.year}` : `Month ${r.month}`}</strong></td>
+                            <td style="color:var(--emerald);">${formatINR(r.principalPaid)}</td>
+                            <td style="color:var(--amber);">${formatINR(r.interestPaid)}</td>
+                            <td><strong>${formatINR(r.balance)}</strong></td>
+                          </tr>
+                        `
+                      )
+                      .join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (state.activeTool === 'sip') {
+        const sip = computeSipDetails(state.sipMonthly, state.sipReturn, state.sipYears);
+        toolBody = `
+          <div class="card" style="display:grid;gap:20px;">
+            <div class="split-12">
+              <div class="col-7" style="display:grid;gap:16px;">
+                <div>
+                  <label class="field-label" for="sip-m">Monthly SIP: ${formatINR(state.sipMonthly)}</label>
+                  <input id="sip-m" type="range" min="500" max="200000" step="500" value="${state.sipMonthly}" class="range-control" data-bind="sipMonthly" data-type="number" />
+                </div>
+                <div>
+                  <label class="field-label" for="sip-r">Expected Annual Return: ${state.sipReturn}%</label>
+                  <input id="sip-r" type="range" min="4" max="25" step="0.5" value="${state.sipReturn}" class="range-control" data-bind="sipReturn" data-type="number" />
+                </div>
+                <div>
+                  <label class="field-label" for="sip-y">Duration: ${state.sipYears} Years</label>
+                  <input id="sip-y" type="range" min="1" max="35" step="1" value="${state.sipYears}" class="range-control" data-bind="sipYears" data-type="number" />
+                </div>
+              </div>
+              <div class="result-box col-5" style="display:grid;gap:10px;align-content:space-between;">
+                <div>
+                  <div style="font-size:12px;color:var(--text-muted);font-weight:700;">ESTIMATED MATURITY</div>
+                  <div class="result-big" style="color:var(--emerald);">${formatINR(sip.value)}</div>
+                </div>
+                <div style="border-top:1px solid var(--border-light);padding-top:10px;font-size:13px;display:grid;gap:6px;">
+                  <div style="display:flex;justify-content:space-between;"><span>Total Invested</span><strong>${formatINR(sip.invested)}</strong></div>
+                  <div style="display:flex;justify-content:space-between;"><span>Estimated Gain</span><strong style="color:var(--emerald);">+${formatINR(sip.returns)}</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Year</th>
+                    <th>Invested Capital</th>
+                    <th>Estimated Returns</th>
+                    <th>Projected Value</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${sip.rows
+                    .map(
+                      (r) => `
+                        <tr>
+                          <td>Year ${r.year}</td>
+                          <td>${formatINR(r.invested)}</td>
+                          <td style="color:var(--emerald);">${formatINR(r.returns)}</td>
+                          <td><strong>${formatINR(r.value)}</strong></td>
+                        </tr>
+                      `
+                    )
+                    .join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      } else if (state.activeTool === 'tax') {
+        const tx = computeTaxDetails(state.taxGross, state.taxDeductions);
+        toolBody = `
+          <div class="card split-12">
+            <div class="col-7" style="display:grid;gap:14px;">
+              <div class="alert alert-info">
+                Estimator uses FY 2025-26 New Tax Regime slab structure with Section 87A rebate up to ₹60,000 on taxable income up to ₹12,00,000 and 4% health &amp; education cess.
+              </div>
+              <div>
+                <label class="field-label" for="tax-g">Annual Gross Income (₹)</label>
+                <input id="tax-g" type="number" min="0" step="10000" value="${state.taxGross}" class="input-control" data-bind="taxGross" data-type="number" />
+              </div>
+              <div>
+                <label class="field-label" for="tax-d">Standard / Permissible Deductions (₹)</label>
+                <input id="tax-d" type="number" min="0" step="5000" value="${state.taxDeductions}" class="input-control" data-bind="taxDeductions" data-type="number" />
+              </div>
+            </div>
+            <div class="result-box col-5" style="display:grid;gap:8px;align-content:start;">
+              <div style="font-size:12px;color:var(--text-muted);font-weight:700;">ESTIMATED ANNUAL TAX</div>
+              <div class="result-big">${formatINR(tx.totalTax)}</div>
+              <div style="font-size:12px;color:var(--text-body);">Effective Rate: <strong>${tx.effectiveRate.toFixed(2)}%</strong></div>
+              <div style="border-top:1px solid var(--border-light);padding-top:8px;font-size:13px;display:grid;gap:6px;">
+                <div style="display:flex;justify-content:space-between;"><span>Net Taxable Income</span><strong>${formatINR(tx.taxable)}</strong></div>
+                <div style="display:flex;justify-content:space-between;"><span>87A Rebate</span><strong style="color:var(--emerald);">-${formatINR(tx.rebate87A)}</strong></div>
+                <div style="display:flex;justify-content:space-between;"><span>4% Cess</span><strong>${formatINR(tx.cess)}</strong></div>
+                <div style="display:flex;justify-content:space-between;border-top:1px solid var(--border-light);padding-top:6px;"><span>Post-Tax Income</span><strong>${formatINR(tx.takeHome)}</strong></div>
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (state.activeTool === 'age') {
+        const ageRes = computeAgeDetails(state.ageDob, state.ageTarget);
+        toolBody = `
+          <div class="card" style="display:grid;gap:18px;">
+            <div class="grid-2">
+              <div>
+                <label class="field-label" for="age-dob-inp">Date of Birth</label>
+                <input id="age-dob-inp" type="date" value="${escapeHtml(state.ageDob)}" class="input-control" data-bind="ageDob" />
+              </div>
+              <div>
+                <label class="field-label" for="age-target-inp">Calculate Age As Of</label>
+                <input id="age-target-inp" type="date" value="${escapeHtml(state.ageTarget)}" class="input-control" data-bind="ageTarget" />
+              </div>
+            </div>
+            ${
+              !ageRes
+                ? `<div class="alert alert-error">Enter a valid Date of Birth on or before the target date.</div>`
+                : `
+                  <div class="grid-2">
+                    <div class="result-box">
+                      <div style="font-size:12px;font-weight:700;color:var(--primary);">EXACT AGE</div>
+                      <div style="font-size:24px;font-weight:800;margin-top:6px;">${ageRes.years} Years, ${ageRes.months} Months, ${ageRes.days} Days</div>
+                      <div style="font-size:13px;color:var(--text-body);margin-top:8px;">Next birthday in: <strong>${ageRes.daysUntilBirthday}</strong> days</div>
+                    </div>
+                    <div class="grid-3" style="gap:10px;">
+                      <div class="result-box" style="text-align:center;"><div style="font-size:12px;color:var(--text-muted);">Total Months</div><div style="font-size:20px;font-weight:800;margin-top:4px;">${ageRes.totalMonths.toLocaleString()}</div></div>
+                      <div class="result-box" style="text-align:center;"><div style="font-size:12px;color:var(--text-muted);">Total Weeks</div><div style="font-size:20px;font-weight:800;margin-top:4px;">${ageRes.totalWeeks.toLocaleString()}</div></div>
+                      <div class="result-box" style="text-align:center;"><div style="font-size:12px;color:var(--text-muted);">Total Days</div><div style="font-size:20px;font-weight:800;margin-top:4px;">${ageRes.totalDays.toLocaleString()}</div></div>
+                    </div>
+                  </div>
+                `
+            }
+          </div>
+        `;
+      } else if (state.activeTool === 'compress') {
+        const savedPct =
+          state.compOriginalFile && state.compCompressedSize > 0
+            ? Math.max(0, Math.round(((state.compOriginalFile.size - state.compCompressedSize) / state.compOriginalFile.size) * 100))
+            : 0;
+
+        toolBody = `
+          <div class="card" style="display:grid;gap:18px;">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+              <div>
+                <h3 style="margin:0;font-size:17px;">HTML5 Canvas Image Compressor</h3>
+                <p style="margin:4px 0 0;font-size:12px;color:var(--text-muted);">Processed locally in your browser with instant download.</p>
+              </div>
+              <label class="btn btn-primary" for="comp-file-input" style="cursor:pointer;">
+                Choose Image
+                <input id="comp-file-input" type="file" accept="image/*" style="display:none;" />
+              </label>
+            </div>
+
+            ${state.compError ? `<div class="alert alert-warn">${escapeHtml(state.compError)}</div>` : ''}
+
+            <div class="grid-2">
+              <div>
+                <label class="field-label" for="comp-q">Quality: ${Math.round(state.compQuality * 100)}%</label>
+                <input id="comp-q" type="range" min="0.2" max="0.95" step="0.05" value="${state.compQuality}" class="range-control" data-bind="compQuality" data-type="number" data-after="compress" />
+              </div>
+              <div>
+                <label class="field-label" for="comp-w">Max Width</label>
+                <select id="comp-w" class="select-control" data-bind="compMaxWidth" data-type="number" data-after="compress">
+                  <option value="800" ${state.compMaxWidth === 800 ? 'selected' : ''}>800px (Web / Form)</option>
+                  <option value="1280" ${state.compMaxWidth === 1280 ? 'selected' : ''}>1280px (HD)</option>
+                  <option value="1920" ${state.compMaxWidth === 1920 ? 'selected' : ''}>1920px (Full HD)</option>
+                  <option value="4000" ${state.compMaxWidth === 4000 ? 'selected' : ''}>4000px (Keep Original Width)</option>
+                </select>
+              </div>
+            </div>
+
+            ${
+              state.compOriginalFile
+                ? `
+                  <div class="grid-3" style="gap:12px;">
+                    <div class="result-box"><span style="font-size:12px;color:var(--text-muted);display:block;">Original</span><strong>${formatBytes(state.compOriginalFile.size)}</strong></div>
+                    <div class="result-box"><span style="font-size:12px;color:var(--text-muted);display:block;">Compressed</span><strong style="color:var(--emerald);">${formatBytes(state.compCompressedSize)}</strong></div>
+                    <div class="result-box"><span style="font-size:12px;color:var(--text-muted);display:block;">Saved</span><strong style="color:var(--primary);">${savedPct}%</strong></div>
+                  </div>
+                  <div class="grid-2">
+                    <div class="result-box" style="text-align:center;">
+                      <div style="font-size:12px;font-weight:700;margin-bottom:8px;">Original</div>
+                      <img src="${state.compOriginalUrl}" alt="Original upload" style="max-height:220px;max-width:100%;border-radius:8px;" />
+                    </div>
+                    <div class="result-box" style="text-align:center;">
+                      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                        <span style="font-size:12px;font-weight:700;">Compressed</span>
+                        ${
+                          state.compCompressedUrl
+                            ? `<a class="btn btn-emerald" href="${state.compCompressedUrl}" download="compressed-${escapeHtml(
+                                state.compOriginalFile.name.replace(/\.[^.]+$/, '')
+                              )}.jpg">Download</a>`
+                            : ''
+                        }
+                      </div>
+                      ${
+                        state.compCompressedUrl
+                          ? `<img src="${state.compCompressedUrl}" alt="Compressed preview" style="max-height:220px;max-width:100%;border-radius:8px;" />`
+                          : ''
+                      }
+                    </div>
+                  </div>
+                `
+                : ''
+            }
+          </div>
+        `;
+      } else {
+        toolBody = `
+          <div class="card" style="display:grid;gap:18px;">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+              <div>
+                <h3 style="margin:0;font-size:17px;">Passport Size Photo Maker (3.5cm × 4.5cm)</h3>
+                <p style="margin:4px 0 0;font-size:12px;color:var(--text-muted);">Auto-crops/resizes to 3.5×4.5cm ratio (413×531px) or 4-up printable sheet.</p>
+              </div>
+              <label class="btn btn-primary" for="pass-file-input" style="cursor:pointer;">
+                Upload Photo
+                <input id="pass-file-input" type="file" accept="image/*" style="display:none;" />
+              </label>
+            </div>
+
+            ${state.passError ? `<div class="alert alert-error">${escapeHtml(state.passError)}</div>` : ''}
+
+            ${
+              state.passSourceUrl
+                ? `
+                  <div class="split-12">
+                    <div class="col-7" style="display:grid;gap:12px;">
+                      <div>
+                        <label class="field-label" for="pass-z">Zoom: ${Number(state.passZoom).toFixed(2)}x</label>
+                        <input id="pass-z" type="range" min="1" max="2.5" step="0.05" value="${state.passZoom}" class="range-control" data-bind="passZoom" data-type="number" data-after="passport" />
+                      </div>
+                      <div class="grid-2">
+                        <div>
+                          <label class="field-label" for="pass-x">Horizontal Shift (${state.passOffsetX}px)</label>
+                          <input id="pass-x" type="range" min="-150" max="150" step="2" value="${state.passOffsetX}" class="range-control" data-bind="passOffsetX" data-type="number" data-after="passport" />
+                        </div>
+                        <div>
+                          <label class="field-label" for="pass-y">Vertical Shift (${state.passOffsetY}px)</label>
+                          <input id="pass-y" type="range" min="-150" max="150" step="2" value="${state.passOffsetY}" class="range-control" data-bind="passOffsetY" data-type="number" data-after="passport" />
+                        </div>
+                      </div>
+                      <div class="grid-2">
+                        <div>
+                          <label class="field-label" for="pass-b">Brightness (${state.passBrightness}%)</label>
+                          <input id="pass-b" type="range" min="80" max="130" step="1" value="${state.passBrightness}" class="range-control" data-bind="passBrightness" data-type="number" data-after="passport" />
+                        </div>
+                        <div>
+                          <label class="field-label" for="pass-mode">Output Format</label>
+                          <select id="pass-mode" class="select-control" data-bind="passSheetMode" data-after="passport">
+                            <option value="single" ${state.passSheetMode === 'single' ? 'selected' : ''}>Single 3.5×4.5cm (413×531px)</option>
+                            <option value="sheet4" ${state.passSheetMode === 'sheet4' ? 'selected' : ''}>4-Copy Print Sheet</option>
+                          </select>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="result-box col-5" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;">
+                      ${
+                        state.passOutputUrl
+                          ? `
+                            <img src="${state.passOutputUrl}" alt="Passport size output" style="max-height:240px;max-width:100%;border-radius:8px;border:1px solid var(--border-light);background:#fff;" />
+                            <a class="btn btn-emerald" href="${state.passOutputUrl}" download="${
+                              state.passSheetMode === 'sheet4' ? 'passport-4up.jpg' : 'passport-35x45mm.jpg'
+                            }">Download Passport Photo</a>
+                          `
+                          : ''
+                      }
+                    </div>
+                  </div>
+                `
+                : ''
+            }
+          </div>
+        `;
+      }
+
+      return `
+        <div style="display:grid;gap:20px;">
+          <div class="card">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">
+              <div>
+                <h2 style="margin:0;font-size:20px;">Micro-Tools &amp; Calculators Suite</h2>
+                <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">Finance calculators, exact age, client-side image compression, and 3.5×4.5cm passport photos.</p>
+              </div>
+              <button type="button" class="btn btn-outline" data-action="bookmark" data-key="tool:${state.activeTool}" data-title="${escapeHtml(
+        toolTabs.find((t) => t.id === state.activeTool)?.label || 'Tool'
+      )}">${isSaved ? '★ Saved Tool' : '☆ Bookmark Tool'}</button>
+            </div>
+
+            <div class="grid-4" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr));">
+              ${toolTabs
+                .map(
+                  (t) => `
+                    <button type="button" class="result-box" style="text-align:left;padding:12px;background:${
+                      state.activeTool === t.id ? 'var(--primary)' : 'var(--bg-subtle)'
+                    };color:${state.activeTool === t.id ? '#fff' : 'var(--text-main)'};border-color:${
+                    state.activeTool === t.id ? 'var(--primary)' : 'var(--border-light)'
+                  };" data-action="select-tool" data-tool="${t.id}">
+                      <div style="font-weight:700;font-size:13px;">${escapeHtml(t.label)}</div>
+                      <div style="font-size:11px;opacity:0.8;margin-top:2px;">${escapeHtml(t.sub)}</div>
+                    </button>
+                  `
+                )
+                .join('')}
+            </div>
+          </div>
+
+          ${toolBody}
+        </div>
+      `;
+    }
+
+    function renderSarkariModule() {
+      const cats = ['All', 'Government Schemes', 'Latest Jobs', 'Admit Cards', 'Exam Results'];
+      const q = `${state.globalSearch} ${state.sarkariLocalSearch}`.trim().toLowerCase();
+
+      const list = state.sarkariUpdates.filter((item) => {
+        const catOk = state.sarkariCategory === 'All' || item.category === state.sarkariCategory;
+        if (!catOk) return false;
+        if (!q) return true;
+        return `${item.title} ${item.category} ${item.summary} ${item.eligibility}`.toLowerCase().includes(q);
+      });
+
+      return `
+        <div style="display:grid;gap:20px;">
+          <div class="card" style="display:grid;gap:14px;">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+              <div>
+                <h2 style="margin:0;font-size:20px;">Sarkari Yojana &amp; Job Updates Portal</h2>
+                <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">Synced with Cloud Firestore collection <code>sarkari_updates</code>.</p>
+              </div>
+              <input type="search" class="input-control" style="max-width:280px;" value="${escapeHtml(state.sarkariLocalSearch)}" placeholder="Filter schemes, exams..." data-bind="sarkariLocalSearch" />
+            </div>
+            <div class="chip-row">
+              ${cats
+                .map(
+                  (c) =>
+                    `<button type="button" class="chip-btn ${state.sarkariCategory === c ? 'active' : ''}" data-action="sarkari-cat" data-cat="${escapeHtml(c)}">${escapeHtml(c)}</button>`
+                )
+                .join('')}
+            </div>
+          </div>
+
+          <div class="grid-2">
+            ${list
+              .map((item) => {
+                const saved = state.savedIds.includes(`sarkari:${item.id}`);
+                return `
+                  <article class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+                    <div style="display:grid;gap:10px;">
+                      <div style="display:flex;justify-content:space-between;align-items:center;">
+                        <span class="badge badge-indigo">${escapeHtml(item.category)}</span>
+                        <button type="button" class="chip-btn" data-action="bookmark" data-key="sarkari:${escapeHtml(item.id)}" data-title="${escapeHtml(item.title)}">${saved ? '★ Saved' : '☆ Save'}</button>
+                      </div>
+                      <h3 style="margin:0;font-size:17px;">${escapeHtml(item.title)}</h3>
+                      <p style="margin:0;font-size:13px;color:var(--text-body);">${escapeHtml(item.summary)}</p>
+                      <div class="result-box" style="padding:12px;font-size:12px;display:grid;gap:5px;">
+                        <div><strong>Eligibility:</strong> ${escapeHtml(item.eligibility)}</div>
+                        <div><strong>Schedule:</strong> ${escapeHtml(item.keyDates)}</div>
+                        ${
+                          Array.isArray(item.documents) && item.documents.length
+                            ? `<div><strong>Documents:</strong> ${escapeHtml(item.documents.join(' • '))}</div>`
+                            : ''
+                        }
+                      </div>
+                    </div>
+                    <div style="display:flex;justify-content:space-between;align-items:center;border-top:1px solid #f1f5f9;padding-top:10px;font-size:12px;">
+                      <span style="color:var(--text-muted);">${escapeHtml(item.updatedLabel || item.status)}</span>
+                      ${
+                        item.officialUrl
+                          ? `<a href="${escapeHtml(item.officialUrl)}" target="_blank" rel="noopener noreferrer" style="font-weight:700;">Official Portal ↗</a>`
+                          : ''
+                      }
+                    </div>
+                  </article>
+                `;
+              })
+              .join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderTechModule() {
+      const aiCats = ['All', 'Writing & Research', 'Coding & Dev', 'Image & Design', 'Productivity'];
+      const q = state.globalSearch.trim().toLowerCase();
+
+      const guides = !q
+        ? state.techGuides
+        : state.techGuides.filter((g) => `${g.title} ${g.category} ${g.summary}`.toLowerCase().includes(q));
+
+      const tools = state.aiTools.filter((t) => {
+        const catOk = state.aiCategory === 'All' || t.category === state.aiCategory;
+        if (!catOk) return false;
+        if (!q) return true;
+        return `${t.name} ${t.category} ${t.useCase}`.toLowerCase().includes(q);
+      });
+
+      return `
+        <div style="display:grid;gap:28px;">
+          <section style="display:grid;gap:14px;">
+            <div>
+              <h2 style="margin:0;font-size:20px;">Step-by-Step Tech Tutorials</h2>
+              <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">Check off steps and copy official URLs or navigation paths.</p>
+            </div>
+
+            <div class="grid-3">
+              ${guides
+                .map((guide) => {
+                  const isSaved = state.savedIds.includes(`guide:${guide.id}`);
+                  return `
+                    <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+                      <div style="display:grid;gap:10px;">
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                          <span class="badge badge-emerald">${escapeHtml(guide.category)}</span>
+                          <button type="button" class="chip-btn" data-action="bookmark" data-key="guide:${escapeHtml(guide.id)}" data-title="${escapeHtml(guide.title)}">${isSaved ? '★ Saved' : '☆ Save'}</button>
+                        </div>
+                        <h3 style="margin:0;font-size:16px;">${escapeHtml(guide.title)}</h3>
+                        <p style="margin:0;font-size:12px;color:var(--text-body);">${escapeHtml(guide.summary)}</p>
+
+                        <div style="display:grid;gap:8px;">
+                          ${(guide.steps || [])
+                            .map((st, idx) => {
+                              const stepKey = `${guide.id}-${idx}`;
+                              const done = Boolean(state.completedSteps[stepKey]);
+                              const copyKey = `${stepKey}-copy`;
+                              return `
+                                <div class="result-box" style="padding:10px;font-size:12px;display:grid;gap:6px;">
+                                  <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;">
+                                    <input type="checkbox" ${done ? 'checked' : ''} data-action="toggle-step" data-step-key="${escapeHtml(stepKey)}" />
+                                    <span class="${done ? 'line-through' : ''}"><strong>${idx + 1}. ${escapeHtml(st.title)}:</strong> ${escapeHtml(st.detail)}</span>
+                                  </label>
+                                  ${
+                                    st.copyText
+                                      ? `
+                                        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding-left:20px;">
+                                          <code style="font-size:11px;background:#fff;padding:3px 6px;border-radius:6px;border:1px solid var(--border-light);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${escapeHtml(st.copyText)}</code>
+                                          <button type="button" class="chip-btn" data-action="copy-text" data-copy-key="${escapeHtml(copyKey)}" data-copy-val="${escapeHtml(st.copyText)}">${state.copiedKey === copyKey ? '✓ Copied' : 'Copy'}</button>
+                                        </div>
+                                      `
+                                      : ''
+                                  }
+                                </div>
+                              `;
+                            })
+                            .join('')}
+                        </div>
+                      </div>
+                      <div style="font-size:12px;color:var(--text-muted);">${escapeHtml(guide.readTime)}</div>
+                    </div>
+                  `;
+                })
+                .join('')}
+            </div>
+          </section>
+
+          <section class="card" style="display:grid;gap:16px;">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+              <div>
+                <h2 style="margin:0;font-size:20px;">Free &amp; Freemium AI Tools Directory</h2>
+                <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">Filter tools by category and launch directly.</p>
+              </div>
+              <div class="chip-row">
+                ${aiCats
+                  .map(
+                    (c) =>
+                      `<button type="button" class="chip-btn ${state.aiCategory === c ? 'active' : ''}" data-action="ai-cat" data-cat="${escapeHtml(c)}">${escapeHtml(c)}</button>`
+                  )
+                  .join('')}
+              </div>
+            </div>
+
+            <div class="grid-3">
+              ${tools
+                .map(
+                  (t) => `
+                    <div class="result-box" style="display:flex;flex-direction:column;justify-content:space-between;gap:10px;">
+                      <div>
+                        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                          <span style="font-size:11px;font-weight:700;color:var(--primary);">${escapeHtml(t.category)}</span>
+                          <span class="badge badge-emerald">${escapeHtml(t.pricing)}</span>
+                        </div>
+                        <h3 style="margin:8px 0 4px;font-size:15px;">${escapeHtml(t.name)}</h3>
+                        <p style="margin:0;font-size:12px;color:var(--text-body);">${escapeHtml(t.useCase)}</p>
+                      </div>
+                      <a href="${escapeHtml(t.url)}" target="_blank" rel="noopener noreferrer" style="font-size:12px;font-weight:700;">Open Tool ↗</a>
+                    </div>
+                  `
+                )
+                .join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderHealthModule() {
+      const m = computeHealthMetrics();
+      const yogaList = state.yogaPlans.filter((p) => state.yogaGoal === 'All' || p.goal === state.yogaGoal);
+      const q = `${state.globalSearch} ${state.remedySearch}`.trim().toLowerCase();
+      const remList = !q
+        ? state.remedies
+        : state.remedies.filter((r) =>
+            `${r.name} ${r.focus} ${r.ingredients.join(' ')} ${r.steps.join(' ')}`.toLowerCase().includes(q)
+          );
+
+      return `
+        <div style="display:grid;gap:28px;">
+          <section class="card" style="display:grid;gap:18px;">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+              <div>
+                <h2 style="margin:0;font-size:20px;">BMI, BMR &amp; Daily Calorie Calculator</h2>
+                <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">Body Mass Index and Mifflin-St Jeor calorie estimates.</p>
+              </div>
+              <div class="chip-row">
+                <button type="button" class="chip-btn ${state.healthUnit === 'metric' ? 'active' : ''}" data-action="health-unit" data-unit="metric">Metric (cm / kg)</button>
+                <button type="button" class="chip-btn ${state.healthUnit === 'imperial' ? 'active' : ''}" data-action="health-unit" data-unit="imperial">Imperial (ft-in / lb)</button>
+              </div>
+            </div>
+
+            <div class="split-12">
+              <div class="col-7 grid-2" style="gap:12px;">
+                <div>
+                  <label class="field-label" for="h-gen">Sex</label>
+                  <select id="h-gen" class="select-control" data-bind="healthGender">
+                    <option value="male" ${state.healthGender === 'male' ? 'selected' : ''}>Male</option>
+                    <option value="female" ${state.healthGender === 'female' ? 'selected' : ''}>Female</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="h-age">Age (Years)</label>
+                  <input id="h-age" type="number" min="5" max="110" value="${state.healthAge}" class="input-control" data-bind="healthAge" data-type="number" />
+                </div>
+                ${
+                  state.healthUnit === 'metric'
+                    ? `
+                      <div>
+                        <label class="field-label" for="h-cm">Height (cm)</label>
+                        <input id="h-cm" type="number" min="50" max="250" value="${state.healthHeightCm}" class="input-control" data-bind="healthHeightCm" data-type="number" />
+                      </div>
+                      <div>
+                        <label class="field-label" for="h-kg">Weight (kg)</label>
+                        <input id="h-kg" type="number" min="20" max="300" value="${state.healthWeightKg}" class="input-control" data-bind="healthWeightKg" data-type="number" />
+                      </div>
+                    `
+                    : `
+                      <div class="grid-2" style="gap:8px;">
+                        <div>
+                          <label class="field-label" for="h-ft">Feet</label>
+                          <input id="h-ft" type="number" min="1" max="8" value="${state.healthHeightFt}" class="input-control" data-bind="healthHeightFt" data-type="number" />
+                        </div>
+                        <div>
+                          <label class="field-label" for="h-in">Inches</label>
+                          <input id="h-in" type="number" min="0" max="11" value="${state.healthHeightIn}" class="input-control" data-bind="healthHeightIn" data-type="number" />
+                        </div>
+                      </div>
+                      <div>
+                        <label class="field-label" for="h-lb">Weight (lbs)</label>
+                        <input id="h-lb" type="number" min="40" max="650" value="${state.healthWeightLbs}" class="input-control" data-bind="healthWeightLbs" data-type="number" />
+                      </div>
+                    `
+                }
+                <div style="grid-column:1 / -1;">
+                  <label class="field-label" for="h-act">Activity Level</label>
+                  <select id="h-act" class="select-control" data-bind="healthActivity" data-type="number">
+                    <option value="1.2" ${Number(state.healthActivity) === 1.2 ? 'selected' : ''}>Sedentary (1.2x)</option>
+                    <option value="1.375" ${Number(state.healthActivity) === 1.375 ? 'selected' : ''}>Lightly Active (1.375x)</option>
+                    <option value="1.55" ${Number(state.healthActivity) === 1.55 ? 'selected' : ''}>Moderately Active (1.55x)</option>
+                    <option value="1.725" ${Number(state.healthActivity) === 1.725 ? 'selected' : ''}>Very Active (1.725x)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="result-box col-5" style="display:grid;gap:8px;align-content:start;">
+                <div style="display:flex;justify-content:space-between;align-items:baseline;">
+                  <div>
+                    <div style="font-size:12px;color:var(--text-muted);font-weight:700;">BMI</div>
+                    <div class="result-big">${m.bmi.toFixed(1)}</div>
+                  </div>
+                  <span class="badge badge-indigo">${escapeHtml(m.category)}</span>
+                </div>
+                <div style="border-top:1px solid var(--border-light);padding-top:8px;font-size:13px;display:grid;gap:6px;">
+                  <div style="display:flex;justify-content:space-between;"><span>BMR</span><strong>${Math.round(m.bmr).toLocaleString()} kcal/day</strong></div>
+                  <div style="display:flex;justify-content:space-between;"><span>Maintenance (TDEE)</span><strong>${Math.round(m.tdee).toLocaleString()} kcal/day</strong></div>
+                  <div style="display:flex;justify-content:space-between;"><span>Gentle Weight Loss</span><strong style="color:var(--emerald);">~${Math.round(m.lossCals).toLocaleString()} kcal/day</strong></div>
+                  <div style="display:flex;justify-content:space-between;"><span>Lean Gain</span><strong style="color:var(--primary);">~${Math.round(m.gainCals).toLocaleString()} kcal/day</strong></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section style="display:grid;gap:14px;">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+              <div>
+                <h2 style="margin:0;font-size:20px;">Yoga &amp; Diet Plans</h2>
+                <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">Goal-based poses, meal habits, and safety notes.</p>
+              </div>
+              <div class="chip-row">
+                ${['All', 'Weight Loss', 'Diabetes Management', 'Stress & Sleep']
+                  .map(
+                    (g) =>
+                      `<button type="button" class="chip-btn ${state.yogaGoal === g ? 'active-emerald' : ''}" data-action="yoga-goal" data-goal="${escapeHtml(g)}">${escapeHtml(g)}</button>`
+                  )
+                  .join('')}
+              </div>
+            </div>
+
+            <div class="grid-3">
+              ${yogaList
+                .map(
+                  (p) => `
+                    <div class="card" style="display:grid;gap:10px;align-content:start;">
+                      <div style="display:flex;justify-content:space-between;align-items:center;">
+                        <span class="badge badge-emerald">${escapeHtml(p.goal)}</span>
+                        <span style="font-size:12px;color:var(--text-muted);">${escapeHtml(p.duration)}</span>
+                      </div>
+                      <h3 style="margin:0;font-size:16px;">${escapeHtml(p.title)}</h3>
+                      <ul style="margin:0;padding-left:18px;font-size:12px;color:var(--text-body);display:grid;gap:4px;">
+                        ${p.poses.map((pose) => `<li>${escapeHtml(pose)}</li>`).join('')}
+                      </ul>
+                      <div class="result-box" style="padding:10px;font-size:12px;"><strong>Diet:</strong> ${escapeHtml(p.dietGuidance)}</div>
+                      <div class="alert alert-warn" style="font-size:11px;"><strong>Note:</strong> ${escapeHtml(p.precaution)}</div>
+                    </div>
+                  `
+                )
+                .join('')}
+            </div>
+          </section>
+
+          <section class="card" style="display:grid;gap:16px;">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+              <div>
+                <h2 style="margin:0;font-size:20px;">Searchable Ayurvedic Home Remedies</h2>
+                <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">Ingredients, preparation steps, and safety notes.</p>
+              </div>
+              <input type="search" class="input-control" style="max-width:260px;" value="${escapeHtml(state.remedySearch)}" placeholder="Search haldi, tulsi, jeera..." data-bind="remedySearch" />
+            </div>
+
+            <div class="grid-2">
+              ${remList
+                .map((rem) => {
+                  const saved = state.savedIds.includes(`remedy:${rem.id}`);
+                  return `
+                    <div class="result-box" style="display:grid;gap:8px;align-content:start;">
+                      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+                        <div>
+                          <h3 style="margin:0;font-size:15px;">${escapeHtml(rem.name)}</h3>
+                          <span style="font-size:12px;font-weight:600;color:var(--primary);">${escapeHtml(rem.focus)}</span>
+                        </div>
+                        <button type="button" class="chip-btn" data-action="bookmark" data-key="remedy:${escapeHtml(rem.id)}" data-title="${escapeHtml(rem.name)}">${saved ? '★ Saved' : '☆ Save'}</button>
+                      </div>
+                      <div style="font-size:12px;">
+                        <strong>Ingredients:</strong>
+                        <ul style="margin:4px 0 0;padding-left:18px;">${rem.ingredients.map((i) => `<li>${escapeHtml(i)}</li>`).join('')}</ul>
+                      </div>
+                      <div style="font-size:12px;">
+                        <strong>Steps:</strong>
+                        <ol style="margin:4px 0 0;padding-left:18px;">${rem.steps.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}</ol>
+                      </div>
+                      <div style="font-size:11px;color:var(--text-muted);border-top:1px solid var(--border-light);padding-top:6px;">${escapeHtml(rem.safetyNote)}</div>
+                    </div>
+                  `;
+                })
+                .join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderRecipesModule() {
+      const times = ['All', 'Under 10 Mins', '10–25 Mins', '25+ Mins'];
+      const diets = ['All', 'Vrat / Fasting', 'North Indian', 'South Indian', 'High Protein', 'Quick Snacks'];
+      const q = state.globalSearch.trim().toLowerCase();
+
+      const list = state.recipes.filter((r) => {
+        const timeOk = state.recipeTime === 'All' || r.cookTimeCategory === state.recipeTime;
+        const dietOk = state.recipeDiet === 'All' || (Array.isArray(r.tags) && r.tags.includes(state.recipeDiet));
+        if (!timeOk || !dietOk) return false;
+        if (!q) return true;
+        return `${r.title} ${r.summary} ${(r.tags || []).join(' ')} ${(r.ingredients || []).join(' ')}`.toLowerCase().includes(q);
+      });
+
+      return `
+        <div style="display:grid;gap:20px;">
+          <div class="card" style="display:grid;gap:14px;">
+            <div>
+              <h2 style="margin:0;font-size:20px;">Quick &amp; Regional Recipes Hub</h2>
+              <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">Filter by cooking time and dietary/regional tags, check off ingredients, and save favorites.</p>
+            </div>
+            <div class="chip-row">
+              <span style="font-size:12px;font-weight:700;color:var(--text-muted);align-self:center;">Time:</span>
+              ${times
+                .map(
+                  (t) =>
+                    `<button type="button" class="chip-btn ${state.recipeTime === t ? 'active' : ''}" data-action="recipe-time" data-time="${escapeHtml(t)}">${escapeHtml(t)}</button>`
+                )
+                .join('')}
+            </div>
+            <div class="chip-row">
+              <span style="font-size:12px;font-weight:700;color:var(--text-muted);align-self:center;">Category:</span>
+              ${diets
+                .map(
+                  (d) =>
+                    `<button type="button" class="chip-btn ${state.recipeDiet === d ? 'active-emerald' : ''}" data-action="recipe-diet" data-diet="${escapeHtml(d)}">${escapeHtml(d)}</button>`
+                )
+                .join('')}
+            </div>
+          </div>
+
+          <div class="grid-2">
+            ${list
+              .map((rec) => {
+                const saved = state.savedIds.includes(`recipe:${rec.id}`);
+                return `
+                  <article class="card" style="display:grid;gap:12px;align-content:start;">
+                    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+                      <div>
+                        <div class="chip-row" style="margin-bottom:6px;">
+                          <span class="badge badge-amber">${escapeHtml(rec.cookTimeCategory)}</span>
+                          ${(rec.tags || []).map((tg) => `<span class="badge badge-indigo">${escapeHtml(tg)}</span>`).join('')}
+                        </div>
+                        <h3 style="margin:0;font-size:17px;">${escapeHtml(rec.title)}</h3>
+                      </div>
+                      <button type="button" class="chip-btn" data-action="bookmark" data-key="recipe:${escapeHtml(rec.id)}" data-title="${escapeHtml(rec.title)}">${saved ? '★ Saved' : '☆ Save'}</button>
+                    </div>
+
+                    <p style="margin:0;font-size:13px;color:var(--text-body);">${escapeHtml(rec.summary)}</p>
+                    <div style="font-size:12px;color:var(--text-muted);">Prep: <strong>${rec.prepMins}m</strong> • Cook: <strong>${rec.cookMins}m</strong></div>
+
+                    <div style="border-top:1px solid #f1f5f9;padding-top:10px;">
+                      <div style="font-size:12px;font-weight:700;margin-bottom:6px;">Ingredient Checklist</div>
+                      <div style="display:grid;gap:5px;font-size:12px;">
+                        ${(rec.ingredients || [])
+                          .map((ing, idx) => {
+                            const k = `${rec.id}::${idx}`;
+                            const done = Boolean(state.checkedIngredients[k]);
+                            return `
+                              <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;">
+                                <input type="checkbox" ${done ? 'checked' : ''} data-action="toggle-ing" data-ing-key="${escapeHtml(k)}" />
+                                <span class="${done ? 'line-through' : ''}">${escapeHtml(ing)}</span>
+                              </label>
+                            `;
+                          })
+                          .join('')}
+                      </div>
+                    </div>
+
+                    <div style="border-top:1px solid #f1f5f9;padding-top:10px;">
+                      <div style="font-size:12px;font-weight:700;margin-bottom:6px;">Preparation Steps</div>
+                      <ol style="margin:0;padding-left:18px;font-size:12px;color:var(--text-body);display:grid;gap:5px;">
+                        ${(rec.steps || []).map((st) => `<li>${escapeHtml(st)}</li>`).join('')}
+                      </ol>
+                    </div>
+                  </article>
+                `;
+              })
+              .join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderFooter() {
+      return `
+        <footer class="site-footer">
+          <div class="footer-inner">
+            <div>
+              <div class="footer-col-title">Ansonix (ansonix.online)</div>
+              <p style="margin:0;line-height:1.6;">
+                Evergreen calculators, Sarkari Yojana updates, tech &amp; AI directories, wellness guides, and quick &amp; regional recipes.
+              </p>
+            </div>
+
+            <div>
+              <div class="footer-col-title">Modules</div>
+              <button type="button" class="footer-link-btn" data-action="nav-module" data-target="calculators">Micro-Tools &amp; Calculators</button>
+              <button type="button" class="footer-link-btn" data-action="nav-module" data-target="sarkari">Sarkari Yojana &amp; Jobs</button>
+              <button type="button" class="footer-link-btn" data-action="nav-module" data-target="tech">Tech Tutorials &amp; AI Directory</button>
+              <button type="button" class="footer-link-btn" data-action="nav-module" data-target="health">Health, Yoga &amp; Remedies</button>
+              <button type="button" class="footer-link-btn" data-action="nav-module" data-target="recipes">Quick &amp; Regional Recipes</button>
+            </div>
+
+            <div>
+              <div class="footer-col-title">Legal &amp; Login Policies</div>
+              <button type="button" class="footer-link-btn" style="color:var(--primary);font-weight:600;" data-action="nav-legal" data-target="privacy">Privacy Policy</button>
+              <button type="button" class="footer-link-btn" style="color:var(--primary);font-weight:600;" data-action="nav-legal" data-target="terms">Terms &amp; Conditions</button>
+              <button type="button" class="footer-link-btn" style="color:var(--primary);font-weight:600;" data-action="nav-legal" data-target="service-login">Service &amp; Login Policy</button>
+            </div>
+
+            <div>
+              <div class="footer-col-title">Firestore &amp; Security</div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                ${
+                  state.user
+                    ? `<button type="button" class="btn btn-outline" data-action="seed-firestore" ${state.seeding ? 'disabled' : ''}>${state.seeding ? 'Seeding...' : 'Seed Firestore'}</button>`
+                    : ''
+                }
+                <button type="button" class="btn btn-outline" data-action="open-rules">Firestore Rules</button>
+              </div>
+            </div>
+          </div>
+        </footer>
+      `;
+    }
+
+    function renderRulesModal() {
+      if (!state.rulesModalOpen) return '';
+      return `
+        <div class="modal-backdrop" data-action="close-rules">
+          <div class="modal-panel" onclick="event.stopPropagation()">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+              <h3 style="margin:0;font-size:17px;">Firestore Security Rules</h3>
+              <button type="button" class="chip-btn" data-action="close-rules">✕</button>
+            </div>
+            <p style="margin:0 0 12px;font-size:12px;color:var(--text-muted);">
+              Requires authenticated Firebase users (<code>request.auth != null</code>) and scopes user subcollections to <code>request.auth.uid == userId</code>.
+            </p>
+            <pre class="code-block">${escapeHtml(FIRESTORE_RULES_SNIPPET)}</pre>
+            <div style="display:flex;justify-content:flex-end;margin-top:12px;">
+              <button type="button" class="btn btn-primary" data-action="copy-text" data-copy-key="rules-copy" data-copy-val="${escapeHtml(FIRESTORE_RULES_SNIPPET)}">${state.copiedKey === 'rules-copy' ? '✓ Copied Rules' : 'Copy Security Rules'}</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderMainBody() {
+      if (!state.authReady) {
+        return `<div class="card" style="text-align:center;padding:36px;color:var(--text-muted);">Checking authentication session...</div>`;
+      }
+      const isGated = GATED_MODULES.includes(state.activeView);
+      if (state.showLoginScreen || (isGated && !state.user)) {
+        return renderLoginScreen();
+      }
+      if (
+        state.activeView === 'privacy' ||
+        state.activeView === 'terms' ||
+        state.activeView === 'service-login'
+      ) {
+        return renderLegalView();
+      }
+      if (state.activeView === 'home') return renderLongHome();
+      if (state.activeView === 'calculators') return renderCalculatorsModule();
+      if (state.activeView === 'sarkari') return renderSarkariModule();
+      if (state.activeView === 'tech') return renderTechModule();
+      if (state.activeView === 'health') return renderHealthModule();
+      if (state.activeView === 'recipes') return renderRecipesModule();
+      return renderLongHome();
+    }
+
+    function render() {
+      const appEl = document.getElementById('app');
+      if (!appEl) return;
+
+      appEl.innerHTML = `
+        ${renderHeader()}
+        <main class="main-container">${renderMainBody()}</main>
+        ${renderFooter()}
+        ${renderRulesModal()}
+        ${state.toastMsg ? `<div class="toast">${escapeHtml(state.toastMsg)}</div>` : ''}
+      `;
+    }
+
+    // ------------------------------------------------------------------------
+    // 9. EVENT DELEGATION & FILE INPUT BINDINGS
+    // ------------------------------------------------------------------------
+    document.addEventListener('click', (e) => {
+      const scrollBtn = e.target.closest('[data-scroll]');
+      if (scrollBtn) {
+        const targetId = scrollBtn.getAttribute('data-scroll');
+        const el = document.getElementById(targetId);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+
+      const policyBox = e.target.closest('input[data-policy]');
+      if (policyBox) {
+        togglePolicyFlag(policyBox.getAttribute('data-policy'));
+        return;
+      }
+
+      const actionEl = e.target.closest('[data-action]');
+      if (!actionEl) return;
+      const action = actionEl.getAttribute('data-action');
+
+      if (action === 'go-home') {
+        state.showLoginScreen = false;
+        setView('home');
+      } else if (action === 'nav-module') {
+        openModule(actionEl.getAttribute('data-target'));
+      } else if (action === 'nav-legal') {
+        state.showLoginScreen = false;
+        setView(actionEl.getAttribute('data-target'));
+      } else if (action === 'open-login') {
+        state.showLoginScreen = true;
+        render();
+      } else if (action === 'sign-out') {
+        handleSignOut();
+      } else if (action === 'share-link') {
+        const shareUrl = `${window.location.origin}${window.location.pathname}#view=${state.activeView}`;
+        copyToClipboard('share-btn', shareUrl);
+        showToast('Shareable link copied.');
+      } else if (action === 'accept-all-only') {
+        acceptAllPolicies(false);
+      } else if (action === 'accept-all-proceed') {
+        acceptAllPolicies(true);
+      } else if (action === 'auth-method') {
+        state.authMethod = actionEl.getAttribute('data-method');
+        state.authError = '';
+        render();
+      } else if (action === 'email-mode') {
+        state.emailMode = actionEl.getAttribute('data-mode');
+        state.authError = '';
+        render();
+      } else if (action === 'google-sign-in') {
+        handleGoogleAuth();
+      } else if (action === 'toggle-faq') {
+        const idx = Number(actionEl.getAttribute('data-idx'));
+        state.openFaqIdx = state.openFaqIdx === idx ? -1 : idx;
+        render();
+      } else if (action === 'select-tool') {
+        state.activeTool = actionEl.getAttribute('data-tool');
+        render();
+      } else if (action === 'emi-mode') {
+        state.emiScheduleMode = actionEl.getAttribute('data-mode');
+        render();
+      } else if (action === 'sarkari-cat') {
+        state.sarkariCategory = actionEl.getAttribute('data-cat');
+        render();
+      } else if (action === 'ai-cat') {
+        state.aiCategory = actionEl.getAttribute('data-cat');
+        render();
+      } else if (action === 'health-unit') {
+        state.healthUnit = actionEl.getAttribute('data-unit');
+        render();
+      } else if (action === 'yoga-goal') {
+        state.yogaGoal = actionEl.getAttribute('data-goal');
+        render();
+      } else if (action === 'recipe-time') {
+        state.recipeTime = actionEl.getAttribute('data-time');
+        render();
+      } else if (action === 'recipe-diet') {
+        state.recipeDiet = actionEl.getAttribute('data-diet');
+        render();
+      } else if (action === 'bookmark') {
+        toggleBookmark(actionEl.getAttribute('data-key'), actionEl.getAttribute('data-title'));
+      } else if (action === 'toggle-step') {
+        const sk = actionEl.getAttribute('data-step-key');
+        state.completedSteps[sk] = !state.completedSteps[sk];
+        render();
+      } else if (action === 'toggle-ing') {
+        const ik = actionEl.getAttribute('data-ing-key');
+        state.checkedIngredients[ik] = !state.checkedIngredients[ik];
+        render();
+      } else if (action === 'copy-text') {
+        copyToClipboard(actionEl.getAttribute('data-copy-key'), actionEl.getAttribute('data-copy-val'));
+      } else if (action === 'seed-firestore') {
+        seedFirestoreCatalog();
+      } else if (action === 'open-rules') {
+        state.rulesModalOpen = true;
+        render();
+      } else if (action === 'close-rules') {
+        state.rulesModalOpen = false;
+        render();
+      }
+    });
+
+    document.addEventListener('input', (e) => {
+      if (e.target.id === 'global-search-input') {
+        state.globalSearch = e.target.value;
+        render();
+        const restored = document.getElementById('global-search-input');
+        if (restored) {
+          restored.focus();
+          restored.setSelectionRange(restored.value.length, restored.value.length);
+        }
+        return;
+      }
+
+      if (e.target.id === 'auth-email') {
+        state.loginEmail = e.target.value;
+        return;
+      }
+      if (e.target.id === 'auth-password') {
+        state.loginPassword = e.target.value;
+        return;
+      }
+
+      const bindKey = e.target.getAttribute('data-bind');
+      if (!bindKey) return;
+      const isNum = e.target.getAttribute('data-type') === 'number';
+      state[bindKey] = isNum ? Number(e.target.value) : e.target.value;
+
+      const after = e.target.getAttribute('data-after');
+      if (after === 'compress') {
+        runImageCompression();
+      } else if (after === 'passport') {
+        runPassportCrop();
+      }
+      render();
+    });
+
+    document.addEventListener('change', (e) => {
+      if (e.target.id === 'comp-file-input') {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        if (!file.type.startsWith('image/')) {
+          state.compError = 'Please select a valid image file.';
+          render();
+          return;
+        }
+        state.compError = '';
+        state.compOriginalFile = file;
+        if (state.compOriginalUrl) URL.revokeObjectURL(state.compOriginalUrl);
+        state.compOriginalUrl = URL.createObjectURL(file);
+        runImageCompression();
+        return;
+      }
+
+      if (e.target.id === 'pass-file-input') {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        if (!file.type.startsWith('image/')) {
+          state.passError = 'Please select a valid portrait image.';
+          render();
+          return;
+        }
+        state.passError = '';
+        state.passZoom = 1;
+        state.passOffsetX = 0;
+        state.passOffsetY = 0;
+        state.passBrightness = 105;
+        if (state.passSourceUrl) URL.revokeObjectURL(state.passSourceUrl);
+        state.passSourceUrl = URL.createObjectURL(file);
+        runPassportCrop();
+        return;
+      }
+
+      const bindKey = e.target.getAttribute('data-bind');
+      if (!bindKey) return;
+      const isNum = e.target.getAttribute('data-type') === 'number';
+      state[bindKey] = isNum ? Number(e.target.value) : e.target.value;
+
+      const after = e.target.getAttribute('data-after');
+      if (after === 'compress') runImageCompression();
+      if (after === 'passport') runPassportCrop();
+      render();
+    });
+
+    document.addEventListener('submit', (e) => {
+      if (e.target.id === 'email-auth-form') {
+        e.preventDefault();
+        handleEmailAuth(state.emailMode, state.loginEmail, state.loginPassword);
+      }
+    });
+
+    window.addEventListener('hashchange', () => {
+      const next = getInitialView();
+      if (next !== state.activeView) {
+        state.activeView = next;
+        applySeoForView(next, state.sarkariUpdates);
+        render();
+      }
+    });
+
+    // ------------------------------------------------------------------------
+    // 10. FIREBASE AUTH & REAL-TIME FIRESTORE LISTENERS
+    // ------------------------------------------------------------------------
+    let unsubSarkari = null;
+    let unsubGuides = null;
+    let unsubTools = null;
+    let unsubRecipes = null;
+    let unsubBookmarks = null;
+
+    function cleanupFirestoreSubs() {
+      if (unsubSarkari) unsubSarkari();
+      if (unsubGuides) unsubGuides();
+      if (unsubTools) unsubTools();
+      if (unsubRecipes) unsubRecipes();
+      if (unsubBookmarks) unsubBookmarks();
+      unsubSarkari = unsubGuides = unsubTools = unsubRecipes = unsubBookmarks = null;
+    }
+
+    onAuthStateChanged(auth, (currentUser) => {
+      state.user = currentUser;
+      state.authReady = true;
+      state.authError = '';
+      cleanupFirestoreSubs();
+
+      if (currentUser) {
+        state.showLoginScreen = false;
+
+        unsubSarkari = onSnapshot(collection(db, 'sarkari_updates'), (snap) => {
+          if (!snap.empty) {
+            state.sarkariUpdates = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+            applySeoForView(state.activeView, state.sarkariUpdates);
+            render();
+          }
+        }, () => {});
+
+        unsubGuides = onSnapshot(collection(db, 'tech_guides'), (snap) => {
+          if (!snap.empty) {
+            state.techGuides = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+            render();
+          }
+        }, () => {});
+
+        unsubTools = onSnapshot(collection(db, 'ai_tools'), (snap) => {
+          if (!snap.empty) {
+            state.aiTools = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+            render();
+          }
+        }, () => {});
+
+        unsubRecipes = onSnapshot(collection(db, 'recipes'), (snap) => {
+          if (!snap.empty) {
+            state.recipes = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+            render();
+          }
+        }, () => {});
+
+        unsubBookmarks = onSnapshot(collection(db, 'users', currentUser.uid, 'bookmarks'), (snap) => {
+          const remote = snap.docs.map((d) => d.data().itemKey || d.id);
+          state.savedIds = Array.from(new Set([...state.savedIds, ...remote]));
+          localStorage.setItem('ansonix_saved_ids', JSON.stringify(state.savedIds));
+          render();
+        }, () => {});
+      }
+
+      render();
+    });
+
+    // Initial boot
+    applySeoForView(state.activeView, state.sarkariUpdates);
+    render();
+  </script>
+</body>
+</html>
